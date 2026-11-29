@@ -2,16 +2,16 @@
   "number": 424,
   "title": "2026年11月28日のタスク",
   "date": "2026-11-28",
-  "state": "open",
-  "updatedAt": "2026-11-28T00:45:17Z",
+  "state": "closed",
+  "updatedAt": "2026-11-28T15:53:50Z",
   "sections": [
     "持ち越し",
     "先行"
   ],
   "declaredCount": 21,
   "advanceDeclaredCount": 15,
-  "count": 36,
-  "minutes": 948.0,
+  "count": 37,
+  "minutes": 963.0,
   "items": [
     {
       "name": "音楽",
@@ -34,11 +34,11 @@
     {
       "name": "英語",
       "originDate": "2026-11-24",
-      "checked": false,
+      "checked": true,
       "minutes": 27.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 英語2026/11/24（残り時間：27分）"
+      "raw": "- [x] 英語2026/11/24（残り時間：27分）"
     },
     {
       "name": "音楽",
@@ -53,10 +53,10 @@
       "name": "開発",
       "originDate": "2026-11-24",
       "checked": false,
-      "minutes": 7.0,
+      "minutes": 1.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 開発2026/11/24（残り時間：7分）"
+      "raw": "- [ ] 開発2026/11/24（残り時間：1分）"
     },
     {
       "name": "IT・技術学習",
@@ -259,11 +259,11 @@
     {
       "name": "汎用タスク",
       "originDate": "2026-11-18",
-      "checked": false,
+      "checked": true,
       "minutes": 18.0,
       "minutesSource": "parsed",
       "section": "先行",
-      "raw": "- [ ] 汎用タスク2026/11/18（18分）"
+      "raw": "- [x] 汎用タスク2026/11/18（18分）"
     },
     {
       "name": "数学",
@@ -277,11 +277,11 @@
     {
       "name": "汎用タスク",
       "originDate": "2026-11-19",
-      "checked": false,
+      "checked": true,
       "minutes": 9.0,
       "minutesSource": "parsed",
       "section": "先行",
-      "raw": "- [ ] 汎用タスク2026/11/19（9分）"
+      "raw": "- [x] 汎用タスク2026/11/19（9分）"
     },
     {
       "name": "数学",
@@ -296,10 +296,10 @@
       "name": "汎用タスク",
       "originDate": "2026-11-22",
       "checked": false,
-      "minutes": 35.0,
+      "minutes": 7.0,
       "minutesSource": "parsed",
       "section": "先行",
-      "raw": "- [ ] 汎用タスク2026/11/22（35分）"
+      "raw": "- [ ] 汎用タスク2026/11/22（7分）"
     },
     {
       "name": "理科",
@@ -336,6 +336,15 @@
       "minutesSource": "parsed",
       "section": "先行",
       "raw": "- [ ] 本読書2026/11/26（62分）"
+    },
+    {
+      "name": "数学",
+      "originDate": "2026-11-28",
+      "checked": false,
+      "minutes": 49.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 数学2026/11/28（49分）"
     }
   ]
 }

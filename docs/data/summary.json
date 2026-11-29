@@ -1,5 +1,5 @@
 {
-  "latestIssue": 424,
+  "latestIssue": 425,
   "items": [
     "英語",
     "国語",
@@ -12,8 +12,8 @@
     "高校数学",
     "本読書",
     "マラソン日記",
-    "漢字検定",
     "社会・一般常識",
+    "漢字検定",
     "理科",
     "フロントエンドまたはサーバー系に関係する学習",
     "中学数学"
@@ -17824,9 +17824,9 @@
       "declaredCount": 21,
       "total": {
         "count": 21,
-        "minutes": 378.0,
-        "checkedCount": 0,
-        "checkedMinutes": 0.0
+        "minutes": 372.0,
+        "checkedCount": 1,
+        "checkedMinutes": 27.0
       },
       "byItem": {
         "IT・技術学習": {
@@ -17856,12 +17856,12 @@
         "英語": {
           "count": 4,
           "minutes": 75.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 1,
+          "checkedMinutes": 27.0
         },
         "開発": {
           "count": 4,
-          "minutes": 101.0,
+          "minutes": 95.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
@@ -17875,7 +17875,70 @@
       "byOriginMonth": {
         "2026-11": {
           "count": 21,
-          "minutes": 378.0,
+          "minutes": 372.0,
+          "checkedCount": 1,
+          "checkedMinutes": 27.0
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "issue": 425,
+      "declaredCount": 25,
+      "total": {
+        "count": 25,
+        "minutes": 433.0,
+        "checkedCount": 0,
+        "checkedMinutes": 0.0
+      },
+      "byItem": {
+        "IT・技術学習": {
+          "count": 5,
+          "minutes": 129.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "国語": {
+          "count": 5,
+          "minutes": 56.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "理科": {
+          "count": 2,
+          "minutes": 28.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "社会・一般常識": {
+          "count": 2,
+          "minutes": 21.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "英語": {
+          "count": 3,
+          "minutes": 48.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "開発": {
+          "count": 4,
+          "minutes": 95.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "音楽": {
+          "count": 4,
+          "minutes": 56.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-11": {
+          "count": 25,
+          "minutes": 433.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }
