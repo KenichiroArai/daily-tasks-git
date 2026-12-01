@@ -695,20 +695,20 @@
       "declaredCount": 9,
       "total": {
         "count": 10,
-        "minutes": 376.0,
+        "minutes": 408.0,
         "checkedCount": 1,
         "checkedMinutes": 11.0
       },
       "byItem": {
         "数学": {
-          "count": 7,
-          "minutes": 327.0,
+          "count": 8,
+          "minutes": 389.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
         "本読書": {
-          "count": 3,
-          "minutes": 49.0,
+          "count": 2,
+          "minutes": 19.0,
           "checkedCount": 1,
           "checkedMinutes": 11.0
         }
@@ -722,7 +722,7 @@
         },
         "2026-12": {
           "count": 1,
-          "minutes": 30.0,
+          "minutes": 62.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }

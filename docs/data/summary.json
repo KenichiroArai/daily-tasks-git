@@ -18013,7 +18013,7 @@
       "declaredCount": 22,
       "total": {
         "count": 22,
-        "minutes": 338.0,
+        "minutes": 337.0,
         "checkedCount": 0,
         "checkedMinutes": 0.0
       },
@@ -18050,7 +18050,7 @@
         },
         "英語": {
           "count": 3,
-          "minutes": 26.0,
+          "minutes": 25.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
@@ -18070,7 +18070,7 @@
       "byOriginMonth": {
         "2026-11": {
           "count": 22,
-          "minutes": 338.0,
+          "minutes": 337.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }
