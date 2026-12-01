@@ -2,16 +2,16 @@
   "number": 426,
   "title": "2026年11月30日のタスク",
   "date": "2026-11-30",
-  "state": "open",
-  "updatedAt": "2026-11-29T15:44:57Z",
+  "state": "closed",
+  "updatedAt": "2026-11-30T15:37:12Z",
   "sections": [
     "持ち越し",
     "先行"
   ],
   "declaredCount": 21,
   "advanceDeclaredCount": 8,
-  "count": 29,
-  "minutes": 712.0,
+  "count": 31,
+  "minutes": 761.0,
   "items": [
     {
       "name": "音楽",
@@ -35,10 +35,10 @@
       "name": "英語",
       "originDate": "2026-11-25",
       "checked": false,
-      "minutes": 25.0,
+      "minutes": 8.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 英語2026/11/25（残り時間：25分）"
+      "raw": "- [ ] 英語2026/11/25（残り時間：8分）"
     },
     {
       "name": "開発",
@@ -106,20 +106,20 @@
     {
       "name": "理科",
       "originDate": "2026-11-27",
-      "checked": false,
+      "checked": true,
       "minutes": 15.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 理科2026/11/27（残り時間：15分）"
+      "raw": "- [x] 理科2026/11/27（残り時間：15分）"
     },
     {
       "name": "社会・一般常識",
       "originDate": "2026-11-27",
-      "checked": false,
+      "checked": true,
       "minutes": 6.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 社会・一般常識2026/11/27（残り時間：6分）"
+      "raw": "- [x] 社会・一般常識2026/11/27（残り時間：6分）"
     },
     {
       "name": "開発",
@@ -151,20 +151,20 @@
     {
       "name": "理科",
       "originDate": "2026-11-28",
-      "checked": false,
+      "checked": true,
       "minutes": 13.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 理科2026/11/28（残り時間：13分）"
+      "raw": "- [x] 理科2026/11/28（残り時間：13分）"
     },
     {
       "name": "社会・一般常識",
       "originDate": "2026-11-28",
       "checked": false,
-      "minutes": 15.0,
+      "minutes": 6.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 社会・一般常識2026/11/28（残り時間：15分）"
+      "raw": "- [ ] 社会・一般常識2026/11/28（残り時間：6分）"
     },
     {
       "name": "音楽",
@@ -273,6 +273,24 @@
       "minutesSource": "parsed",
       "section": "先行",
       "raw": "- [x] 汎用タスク2026/11/29（23分）"
+    },
+    {
+      "name": "数学",
+      "originDate": "2026-11-30",
+      "checked": false,
+      "minutes": 48.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 数学2026/11/30（48分）"
+    },
+    {
+      "name": "本読書",
+      "originDate": "2026-11-30",
+      "checked": false,
+      "minutes": 27.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 本読書2026/11/30（27分）"
     }
   ]
 }
