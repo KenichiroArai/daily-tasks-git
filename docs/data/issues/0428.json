@@ -3,33 +3,33 @@
   "title": "2026年12月02日のタスク",
   "date": "2026-12-02",
   "state": "open",
-  "updatedAt": "2026-12-02T00:37:17Z",
+  "updatedAt": "2026-12-02T14:48:35Z",
   "sections": [
     "持ち越し",
     "先行"
   ],
   "declaredCount": 25,
   "advanceDeclaredCount": 9,
-  "count": 34,
-  "minutes": 725.0,
+  "count": 35,
+  "minutes": 746.0,
   "items": [
     {
       "name": "音楽",
       "originDate": "2026-11-24",
-      "checked": false,
+      "checked": true,
       "minutes": 11.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 音楽2026/11/24（残り時間：11分）"
+      "raw": "- [x] 音楽2026/11/24（残り時間：11分）"
     },
     {
       "name": "国語",
       "originDate": "2026-11-25",
-      "checked": false,
+      "checked": true,
       "minutes": 7.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 国語2026/11/25（残り時間：7分）"
+      "raw": "- [x] 国語2026/11/25（残り時間：7分）"
     },
     {
       "name": "英語",
@@ -43,11 +43,11 @@
     {
       "name": "国語",
       "originDate": "2026-11-26",
-      "checked": false,
+      "checked": true,
       "minutes": 15.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 国語2026/11/26（残り時間：15分）"
+      "raw": "- [x] 国語2026/11/26（残り時間：15分）"
     },
     {
       "name": "英語",
@@ -62,10 +62,10 @@
       "name": "音楽",
       "originDate": "2026-11-26",
       "checked": false,
-      "minutes": 15.0,
+      "minutes": 11.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 音楽2026/11/26（残り時間：15分）"
+      "raw": "- [ ] 音楽2026/11/26（残り時間：11分）"
     },
     {
       "name": "開発",
@@ -80,10 +80,10 @@
       "name": "国語",
       "originDate": "2026-11-27",
       "checked": false,
-      "minutes": 7.0,
+      "minutes": 1.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 国語2026/11/27（残り時間：7分）"
+      "raw": "- [ ] 国語2026/11/27（残り時間：1分）"
     },
     {
       "name": "英語",
@@ -241,20 +241,20 @@
     {
       "name": "数学",
       "originDate": "2026-11-12",
-      "checked": false,
+      "checked": true,
       "minutes": 35.0,
       "minutesSource": "parsed",
       "section": "先行",
-      "raw": "- [ ] 数学2026/11/12（35分）"
+      "raw": "- [x] 数学2026/11/12（35分）"
     },
     {
       "name": "数学",
       "originDate": "2026-11-19",
       "checked": false,
-      "minutes": 88.0,
+      "minutes": 63.0,
       "minutesSource": "parsed",
       "section": "先行",
-      "raw": "- [ ] 数学2026/11/19（88分）"
+      "raw": "- [ ] 数学2026/11/19（63分）"
     },
     {
       "name": "数学",
@@ -305,10 +305,10 @@
       "name": "本読書",
       "originDate": "2026-11-30",
       "checked": false,
-      "minutes": 8.0,
+      "minutes": 4.0,
       "minutesSource": "parsed",
       "section": "先行",
-      "raw": "- [ ] 本読書2026/11/30（8分）"
+      "raw": "- [ ] 本読書2026/11/30（4分）"
     },
     {
       "name": "数学",
@@ -318,6 +318,15 @@
       "minutesSource": "parsed",
       "section": "先行",
       "raw": "- [ ] 数学2026/12/01（62分）"
+    },
+    {
+      "name": "数学",
+      "originDate": "2026-12-02",
+      "checked": false,
+      "minutes": 60.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 数学2026/12/02（60分）"
     }
   ]
 }
