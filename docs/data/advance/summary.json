@@ -1,5 +1,5 @@
 {
-  "latestIssue": 428,
+  "latestIssue": 429,
   "items": [
     "数学",
     "汎用タスク",
@@ -762,6 +762,45 @@
         "2026-12": {
           "count": 2,
           "minutes": 122.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "issue": 429,
+      "declaredCount": 9,
+      "total": {
+        "count": 10,
+        "minutes": 348.0,
+        "checkedCount": 1,
+        "checkedMinutes": 4.0
+      },
+      "byItem": {
+        "数学": {
+          "count": 8,
+          "minutes": 329.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "本読書": {
+          "count": 2,
+          "minutes": 19.0,
+          "checkedCount": 1,
+          "checkedMinutes": 4.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-11": {
+          "count": 7,
+          "minutes": 211.0,
+          "checkedCount": 1,
+          "checkedMinutes": 4.0
+        },
+        "2026-12": {
+          "count": 3,
+          "minutes": 137.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }
