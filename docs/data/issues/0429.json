@@ -2,8 +2,8 @@
   "number": 429,
   "title": "2026年12月03日のタスク",
   "date": "2026-12-03",
-  "state": "open",
-  "updatedAt": "2026-12-03T03:01:27Z",
+  "state": "closed",
+  "updatedAt": "2026-12-03T15:52:08Z",
   "sections": [
     "持ち越し",
     "先行"
@@ -11,25 +11,25 @@
   "declaredCount": 27,
   "advanceDeclaredCount": 9,
   "count": 37,
-  "minutes": 744.0,
+  "minutes": 731.0,
   "items": [
     {
       "name": "英語",
       "originDate": "2026-11-25",
-      "checked": false,
+      "checked": true,
       "minutes": 7.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 英語2026/11/25（残り時間：7分）"
+      "raw": "- [x] 英語2026/11/25（残り時間：7分）"
     },
     {
       "name": "英語",
       "originDate": "2026-11-26",
       "checked": false,
-      "minutes": 15.0,
+      "minutes": 8.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 英語2026/11/26（残り時間：15分）"
+      "raw": "- [ ] 英語2026/11/26（残り時間：8分）"
     },
     {
       "name": "音楽",
@@ -43,11 +43,11 @@
     {
       "name": "開発",
       "originDate": "2026-11-26",
-      "checked": false,
+      "checked": true,
       "minutes": 39.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 開発2026/11/26（残り時間：39分）"
+      "raw": "- [x] 開発2026/11/26（残り時間：39分）"
     },
     {
       "name": "国語",
@@ -70,11 +70,11 @@
     {
       "name": "開発",
       "originDate": "2026-11-27",
-      "checked": false,
+      "checked": true,
       "minutes": 7.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 開発2026/11/27（残り時間：7分）"
+      "raw": "- [x] 開発2026/11/27（残り時間：7分）"
     },
     {
       "name": "国語",
@@ -88,11 +88,11 @@
     {
       "name": "社会・一般常識",
       "originDate": "2026-11-28",
-      "checked": false,
+      "checked": true,
       "minutes": 6.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 社会・一般常識2026/11/28（残り時間：6分）"
+      "raw": "- [x] 社会・一般常識2026/11/28（残り時間：6分）"
     },
     {
       "name": "音楽",
@@ -124,11 +124,11 @@
     {
       "name": "社会・一般常識",
       "originDate": "2026-11-29",
-      "checked": false,
+      "checked": true,
       "minutes": 15.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 社会・一般常識2026/11/29（残り時間：15分）"
+      "raw": "- [x] 社会・一般常識2026/11/29（残り時間：15分）"
     },
     {
       "name": "国語",
@@ -151,11 +151,11 @@
     {
       "name": "開発",
       "originDate": "2026-11-30",
-      "checked": false,
+      "checked": true,
       "minutes": 22.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 開発2026/11/30（残り時間：22分）"
+      "raw": "- [x] 開発2026/11/30（残り時間：22分）"
     },
     {
       "name": "汎用タスク",
@@ -187,11 +187,11 @@
     {
       "name": "社会・一般常識",
       "originDate": "2026-12-01",
-      "checked": false,
+      "checked": true,
       "minutes": 15.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 社会・一般常識2026/12/01（残り時間：15分）"
+      "raw": "- [x] 社会・一般常識2026/12/01（残り時間：15分）"
     },
     {
       "name": "音楽",
@@ -224,19 +224,19 @@
       "name": "社会・一般常識",
       "originDate": "2026-12-02",
       "checked": false,
-      "minutes": 15.0,
+      "minutes": 9.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 社会・一般常識2026/12/02（残り時間：15分）"
+      "raw": "- [ ] 社会・一般常識2026/12/02（残り時間：9分）"
     },
     {
       "name": "開発",
       "originDate": "2026-12-02",
-      "checked": false,
+      "checked": true,
       "minutes": 21.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 開発2026/12/02（残り時間：21分）"
+      "raw": "- [x] 開発2026/12/02（残り時間：21分）"
     },
     {
       "name": "IT・技術学習",
