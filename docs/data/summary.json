@@ -1,5 +1,5 @@
 {
-  "latestIssue": 430,
+  "latestIssue": 431,
   "items": [
     "英語",
     "国語",
@@ -18232,16 +18232,16 @@
       "declaredCount": 24,
       "total": {
         "count": 24,
-        "minutes": 331.0,
-        "checkedCount": 0,
-        "checkedMinutes": 0.0
+        "minutes": 296.0,
+        "checkedCount": 5,
+        "checkedMinutes": 84.0
       },
       "byItem": {
         "IT・技術学習": {
           "count": 3,
           "minutes": 64.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 3,
+          "checkedMinutes": 64.0
         },
         "国語": {
           "count": 5,
@@ -18251,13 +18251,13 @@
         },
         "汎用タスク": {
           "count": 4,
-          "minutes": 66.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 43.0,
+          "checkedCount": 2,
+          "checkedMinutes": 20.0
         },
         "理科": {
           "count": 4,
-          "minutes": 60.0,
+          "minutes": 48.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
@@ -18283,13 +18283,88 @@
       "byOriginMonth": {
         "2026-11": {
           "count": 11,
-          "minutes": 109.0,
+          "minutes": 97.0,
+          "checkedCount": 2,
+          "checkedMinutes": 11.0
+        },
+        "2026-12": {
+          "count": 13,
+          "minutes": 199.0,
+          "checkedCount": 3,
+          "checkedMinutes": 73.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "issue": 431,
+      "declaredCount": 24,
+      "total": {
+        "count": 24,
+        "minutes": 292.0,
+        "checkedCount": 0,
+        "checkedMinutes": 0.0
+      },
+      "byItem": {
+        "国語": {
+          "count": 6,
+          "minutes": 65.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "本読書": {
+          "count": 1,
+          "minutes": 15.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "汎用タスク": {
+          "count": 2,
+          "minutes": 23.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "理科": {
+          "count": 4,
+          "minutes": 48.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "社会・一般常識": {
+          "count": 2,
+          "minutes": 24.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "英語": {
+          "count": 3,
+          "minutes": 16.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "開発": {
+          "count": 1,
+          "minutes": 30.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "音楽": {
+          "count": 5,
+          "minutes": 71.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-11": {
+          "count": 9,
+          "minutes": 86.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
         "2026-12": {
-          "count": 13,
-          "minutes": 222.0,
+          "count": 15,
+          "minutes": 206.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }

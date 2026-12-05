@@ -1,5 +1,5 @@
 {
-  "latestIssue": 430,
+  "latestIssue": 431,
   "items": [
     "数学",
     "汎用タスク",
@@ -812,34 +812,67 @@
       "declaredCount": 9,
       "total": {
         "count": 9,
-        "minutes": 344.0,
-        "checkedCount": 0,
-        "checkedMinutes": 0.0
+        "minutes": 315.0,
+        "checkedCount": 2,
+        "checkedMinutes": 18.0
       },
       "byItem": {
         "数学": {
           "count": 8,
-          "minutes": 329.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 300.0,
+          "checkedCount": 1,
+          "checkedMinutes": 3.0
         },
         "本読書": {
           "count": 1,
           "minutes": 15.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 1,
+          "checkedMinutes": 15.0
         }
       },
       "byOriginMonth": {
         "2026-11": {
           "count": 6,
-          "minutes": 207.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 178.0,
+          "checkedCount": 1,
+          "checkedMinutes": 3.0
         },
         "2026-12": {
           "count": 3,
           "minutes": 137.0,
+          "checkedCount": 1,
+          "checkedMinutes": 15.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "issue": 431,
+      "declaredCount": 7,
+      "total": {
+        "count": 7,
+        "minutes": 297.0,
+        "checkedCount": 2,
+        "checkedMinutes": 24.0
+      },
+      "byItem": {
+        "数学": {
+          "count": 7,
+          "minutes": 297.0,
+          "checkedCount": 2,
+          "checkedMinutes": 24.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-11": {
+          "count": 5,
+          "minutes": 175.0,
+          "checkedCount": 2,
+          "checkedMinutes": 24.0
+        },
+        "2026-12": {
+          "count": 2,
+          "minutes": 122.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }
