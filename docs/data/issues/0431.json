@@ -3,7 +3,7 @@
   "title": "2026年12月05日のタスク",
   "date": "2026-12-05",
   "state": "open",
-  "updatedAt": "2026-12-05T00:10:48Z",
+  "updatedAt": "2026-12-05T00:15:40Z",
   "sections": [
     "持ち越し",
     "先行"
@@ -11,7 +11,7 @@
   "declaredCount": 24,
   "advanceDeclaredCount": 7,
   "count": 31,
-  "minutes": 589.0,
+  "minutes": 553.0,
   "items": [
     {
       "name": "英語",
@@ -251,10 +251,10 @@
       "name": "数学",
       "originDate": "2026-11-28",
       "checked": false,
-      "minutes": 49.0,
+      "minutes": 13.0,
       "minutesSource": "parsed",
       "section": "先行",
-      "raw": "- [ ] 数学2026/11/28（49分）"
+      "raw": "- [ ] 数学2026/11/28（13分）"
     },
     {
       "name": "数学",

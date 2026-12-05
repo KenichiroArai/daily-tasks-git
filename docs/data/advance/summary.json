@@ -851,14 +851,14 @@
       "declaredCount": 7,
       "total": {
         "count": 7,
-        "minutes": 297.0,
+        "minutes": 261.0,
         "checkedCount": 2,
         "checkedMinutes": 24.0
       },
       "byItem": {
         "数学": {
           "count": 7,
-          "minutes": 297.0,
+          "minutes": 261.0,
           "checkedCount": 2,
           "checkedMinutes": 24.0
         }
@@ -866,7 +866,7 @@
       "byOriginMonth": {
         "2026-11": {
           "count": 5,
-          "minutes": 175.0,
+          "minutes": 139.0,
           "checkedCount": 2,
           "checkedMinutes": 24.0
         },
