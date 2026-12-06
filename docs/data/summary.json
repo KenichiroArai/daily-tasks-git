@@ -1,5 +1,5 @@
 {
-  "latestIssue": 431,
+  "latestIssue": 432,
   "items": [
     "英語",
     "国語",
@@ -18367,6 +18367,75 @@
           "minutes": 198.0,
           "checkedCount": 3,
           "checkedMinutes": 45.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "issue": 432,
+      "declaredCount": 21,
+      "total": {
+        "count": 21,
+        "minutes": 311.0,
+        "checkedCount": 0,
+        "checkedMinutes": 0.0
+      },
+      "byItem": {
+        "国語": {
+          "count": 7,
+          "minutes": 77.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "本読書": {
+          "count": 1,
+          "minutes": 15.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "汎用タスク": {
+          "count": 3,
+          "minutes": 50.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "社会・一般常識": {
+          "count": 3,
+          "minutes": 39.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "英語": {
+          "count": 2,
+          "minutes": 7.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "開発": {
+          "count": 2,
+          "minutes": 82.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "音楽": {
+          "count": 3,
+          "minutes": 41.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-11": {
+          "count": 5,
+          "minutes": 44.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "2026-12": {
+          "count": 16,
+          "minutes": 267.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
         }
       }
     }
