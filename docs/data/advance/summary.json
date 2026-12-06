@@ -850,17 +850,29 @@
       "issue": 431,
       "declaredCount": 7,
       "total": {
-        "count": 7,
-        "minutes": 261.0,
+        "count": 9,
+        "minutes": 306.0,
         "checkedCount": 2,
         "checkedMinutes": 24.0
       },
       "byItem": {
+        "IT・技術学習": {
+          "count": 1,
+          "minutes": 38.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
         "数学": {
           "count": 7,
           "minutes": 261.0,
           "checkedCount": 2,
           "checkedMinutes": 24.0
+        },
+        "理科": {
+          "count": 1,
+          "minutes": 7.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
         }
       },
       "byOriginMonth": {
@@ -871,8 +883,8 @@
           "checkedMinutes": 24.0
         },
         "2026-12": {
-          "count": 2,
-          "minutes": 122.0,
+          "count": 4,
+          "minutes": 167.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }

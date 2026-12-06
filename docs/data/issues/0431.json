@@ -3,33 +3,33 @@
   "title": "2026年12月05日のタスク",
   "date": "2026-12-05",
   "state": "open",
-  "updatedAt": "2026-12-05T00:15:40Z",
+  "updatedAt": "2026-12-05T15:30:16Z",
   "sections": [
     "持ち越し",
     "先行"
   ],
   "declaredCount": 24,
   "advanceDeclaredCount": 7,
-  "count": 31,
-  "minutes": 553.0,
+  "count": 33,
+  "minutes": 585.0,
   "items": [
     {
       "name": "英語",
       "originDate": "2026-11-26",
-      "checked": false,
+      "checked": true,
       "minutes": 8.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 英語2026/11/26（残り時間：8分）"
+      "raw": "- [x] 英語2026/11/26（残り時間：8分）"
     },
     {
       "name": "音楽",
       "originDate": "2026-11-26",
-      "checked": false,
+      "checked": true,
       "minutes": 11.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 音楽2026/11/26（残り時間：11分）"
+      "raw": "- [x] 音楽2026/11/26（残り時間：11分）"
     },
     {
       "name": "国語",
@@ -44,10 +44,10 @@
       "name": "英語",
       "originDate": "2026-11-27",
       "checked": false,
-      "minutes": 3.0,
+      "minutes": 2.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 英語2026/11/27（残り時間：3分）"
+      "raw": "- [ ] 英語2026/11/27（残り時間：2分）"
     },
     {
       "name": "国語",
@@ -61,20 +61,20 @@
     {
       "name": "音楽",
       "originDate": "2026-11-28",
-      "checked": false,
+      "checked": true,
       "minutes": 15.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 音楽2026/11/28（残り時間：15分）"
+      "raw": "- [x] 音楽2026/11/28（残り時間：15分）"
     },
     {
       "name": "理科",
       "originDate": "2026-11-29",
-      "checked": false,
+      "checked": true,
       "minutes": 3.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 理科2026/11/29（残り時間：3分）"
+      "raw": "- [x] 理科2026/11/29（残り時間：3分）"
     },
     {
       "name": "国語",
@@ -89,10 +89,10 @@
       "name": "音楽",
       "originDate": "2026-11-30",
       "checked": false,
-      "minutes": 15.0,
+      "minutes": 11.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 音楽2026/11/30（残り時間：15分）"
+      "raw": "- [ ] 音楽2026/11/30（残り時間：11分）"
     },
     {
       "name": "国語",
@@ -106,11 +106,11 @@
     {
       "name": "理科",
       "originDate": "2026-12-01",
-      "checked": false,
+      "checked": true,
       "minutes": 15.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 理科2026/12/01（残り時間：15分）"
+      "raw": "- [x] 理科2026/12/01（残り時間：15分）"
     },
     {
       "name": "音楽",
@@ -124,11 +124,11 @@
     {
       "name": "理科",
       "originDate": "2026-12-02",
-      "checked": false,
+      "checked": true,
       "minutes": 15.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 理科2026/12/02（残り時間：15分）"
+      "raw": "- [x] 理科2026/12/02（残り時間：15分）"
     },
     {
       "name": "社会・一般常識",
@@ -160,11 +160,11 @@
     {
       "name": "理科",
       "originDate": "2026-12-03",
-      "checked": false,
+      "checked": true,
       "minutes": 15.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 理科2026/12/03（残り時間：15分）"
+      "raw": "- [x] 理科2026/12/03（残り時間：15分）"
     },
     {
       "name": "音楽",
@@ -224,10 +224,10 @@
       "name": "開発",
       "originDate": "2026-12-04",
       "checked": false,
-      "minutes": 30.0,
+      "minutes": 22.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 開発2026/12/04（残り時間：30分）"
+      "raw": "- [ ] 開発2026/12/04（残り時間：22分）"
     },
     {
       "name": "数学",
@@ -291,6 +291,24 @@
       "minutesSource": "parsed",
       "section": "先行",
       "raw": "- [ ] 数学2026/12/02（60分）"
+    },
+    {
+      "name": "IT・技術学習",
+      "originDate": "2026-12-05",
+      "checked": false,
+      "minutes": 38.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] IT・技術学習2026/12/05（38分）"
+    },
+    {
+      "name": "理科",
+      "originDate": "2026-12-05",
+      "checked": false,
+      "minutes": 7.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 理科2026/12/05（7分）"
     }
   ]
 }
