@@ -2,52 +2,52 @@
   "number": 432,
   "title": "2026年12月06日のタスク",
   "date": "2026-12-06",
-  "state": "open",
-  "updatedAt": "2026-12-06T02:41:28Z",
+  "state": "closed",
+  "updatedAt": "2026-12-07T02:03:09Z",
   "sections": [
     "持ち越し",
     "先行"
   ],
   "declaredCount": 21,
   "advanceDeclaredCount": 7,
-  "count": 28,
-  "minutes": 546.0,
+  "count": 30,
+  "minutes": 576.0,
   "items": [
     {
       "name": "国語",
       "originDate": "2026-11-27",
-      "checked": false,
+      "checked": true,
       "minutes": 1.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 国語2026/11/27（残り時間：1分）"
+      "raw": "- [x] 国語2026/11/27（残り時間：1分）"
     },
     {
       "name": "英語",
       "originDate": "2026-11-27",
-      "checked": false,
+      "checked": true,
       "minutes": 2.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 英語2026/11/27（残り時間：2分）"
+      "raw": "- [x] 英語2026/11/27（残り時間：2分）"
     },
     {
       "name": "国語",
       "originDate": "2026-11-28",
-      "checked": false,
+      "checked": true,
       "minutes": 15.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 国語2026/11/28（残り時間：15分）"
+      "raw": "- [x] 国語2026/11/28（残り時間：15分）"
     },
     {
       "name": "国語",
       "originDate": "2026-11-30",
-      "checked": false,
+      "checked": true,
       "minutes": 15.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 国語2026/11/30（残り時間：15分）"
+      "raw": "- [x] 国語2026/11/30（残り時間：15分）"
     },
     {
       "name": "音楽",
@@ -62,10 +62,10 @@
       "name": "国語",
       "originDate": "2026-12-01",
       "checked": false,
-      "minutes": 15.0,
+      "minutes": 5.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 国語2026/12/01（残り時間：15分）"
+      "raw": "- [ ] 国語2026/12/01（残り時間：5分）"
     },
     {
       "name": "音楽",
@@ -89,10 +89,10 @@
       "name": "汎用タスク",
       "originDate": "2026-12-02",
       "checked": false,
-      "minutes": 7.0,
+      "minutes": 4.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 汎用タスク2026/12/02（残り時間：7分）"
+      "raw": "- [ ] 汎用タスク2026/12/02（残り時間：4分）"
     },
     {
       "name": "国語",
@@ -125,10 +125,10 @@
       "name": "本読書",
       "originDate": "2026-12-04",
       "checked": false,
-      "minutes": 15.0,
+      "minutes": 13.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 本読書2026/12/04（残り時間：15分）"
+      "raw": "- [ ] 本読書2026/12/04（残り時間：13分）"
     },
     {
       "name": "国語",
@@ -142,11 +142,11 @@
     {
       "name": "英語",
       "originDate": "2026-12-04",
-      "checked": false,
+      "checked": true,
       "minutes": 5.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 英語2026/12/04（残り時間：5分）"
+      "raw": "- [x] 英語2026/12/04（残り時間：5分）"
     },
     {
       "name": "社会・一般常識",
@@ -264,6 +264,24 @@
       "minutesSource": "parsed",
       "section": "先行",
       "raw": "- [ ] 理科2026/12/05（7分）"
+    },
+    {
+      "name": "英語",
+      "originDate": "2026-12-06",
+      "checked": false,
+      "minutes": 4.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 英語2026/12/06（4分）"
+    },
+    {
+      "name": "数学",
+      "originDate": "2026-12-06",
+      "checked": false,
+      "minutes": 41.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 数学2026/12/06（41分）"
     }
   ]
 }
