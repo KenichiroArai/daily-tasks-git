@@ -18520,9 +18520,9 @@
       "declaredCount": 23,
       "total": {
         "count": 23,
-        "minutes": 403.0,
-        "checkedCount": 0,
-        "checkedMinutes": 0.0
+        "minutes": 394.0,
+        "checkedCount": 1,
+        "checkedMinutes": 11.0
       },
       "byItem": {
         "IT・技術学習": {
@@ -18533,13 +18533,13 @@
         },
         "国語": {
           "count": 5,
-          "minutes": 51.0,
+          "minutes": 50.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
         "本読書": {
           "count": 1,
-          "minutes": 7.0,
+          "minutes": 5.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
@@ -18569,21 +18569,21 @@
         },
         "音楽": {
           "count": 4,
-          "minutes": 56.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 50.0,
+          "checkedCount": 1,
+          "checkedMinutes": 11.0
         }
       },
       "byOriginMonth": {
         "2026-11": {
           "count": 1,
           "minutes": 11.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 1,
+          "checkedMinutes": 11.0
         },
         "2026-12": {
           "count": 22,
-          "minutes": 392.0,
+          "minutes": 383.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }

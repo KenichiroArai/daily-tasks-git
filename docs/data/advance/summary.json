@@ -997,8 +997,8 @@
       "issue": 434,
       "declaredCount": 5,
       "total": {
-        "count": 5,
-        "minutes": 203.0,
+        "count": 7,
+        "minutes": 244.0,
         "checkedCount": 1,
         "checkedMinutes": 57.0
       },
@@ -1010,22 +1010,22 @@
           "checkedMinutes": 0.0
         },
         "数学": {
-          "count": 3,
-          "minutes": 155.0,
+          "count": 4,
+          "minutes": 192.0,
           "checkedCount": 1,
           "checkedMinutes": 57.0
         },
         "英語": {
-          "count": 1,
-          "minutes": 40.0,
+          "count": 2,
+          "minutes": 44.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }
       },
       "byOriginMonth": {
         "2026-12": {
-          "count": 5,
-          "minutes": 203.0,
+          "count": 7,
+          "minutes": 244.0,
           "checkedCount": 1,
           "checkedMinutes": 57.0
         }
