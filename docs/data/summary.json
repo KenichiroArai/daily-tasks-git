@@ -1,5 +1,5 @@
 {
-  "latestIssue": 435,
+  "latestIssue": 436,
   "items": [
     "英語",
     "国語",
@@ -18596,8 +18596,8 @@
       "total": {
         "count": 27,
         "minutes": 489.0,
-        "checkedCount": 0,
-        "checkedMinutes": 0.0
+        "checkedCount": 5,
+        "checkedMinutes": 70.0
       },
       "byItem": {
         "IT・技術学習": {
@@ -18621,8 +18621,8 @@
         "汎用タスク": {
           "count": 5,
           "minutes": 70.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 5,
+          "checkedMinutes": 70.0
         },
         "理科": {
           "count": 3,
@@ -18653,6 +18653,69 @@
         "2026-12": {
           "count": 27,
           "minutes": 489.0,
+          "checkedCount": 5,
+          "checkedMinutes": 70.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "issue": 436,
+      "declaredCount": 27,
+      "total": {
+        "count": 28,
+        "minutes": 540.0,
+        "checkedCount": 0,
+        "checkedMinutes": 0.0
+      },
+      "byItem": {
+        "IT・技術学習": {
+          "count": 3,
+          "minutes": 82.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "国語": {
+          "count": 6,
+          "minutes": 65.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "本読書": {
+          "count": 1,
+          "minutes": 1.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "理科": {
+          "count": 4,
+          "minutes": 53.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "社会・一般常識": {
+          "count": 4,
+          "minutes": 52.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "開発": {
+          "count": 6,
+          "minutes": 233.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "音楽": {
+          "count": 4,
+          "minutes": 54.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-12": {
+          "count": 28,
+          "minutes": 540.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }

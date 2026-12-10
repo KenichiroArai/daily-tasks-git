@@ -2,16 +2,16 @@
   "number": 435,
   "title": "2026年12月09日のタスク",
   "date": "2026-12-09",
-  "state": "open",
-  "updatedAt": "2026-12-09T15:33:58Z",
+  "state": "closed",
+  "updatedAt": "2026-12-10T02:36:32Z",
   "sections": [
     "持ち越し",
     "先行"
   ],
   "declaredCount": 27,
   "advanceDeclaredCount": 6,
-  "count": 35,
-  "minutes": 745.0,
+  "count": 36,
+  "minutes": 849.0,
   "items": [
     {
       "name": "国語",
@@ -34,11 +34,11 @@
     {
       "name": "汎用タスク",
       "originDate": "2026-12-02",
-      "checked": false,
+      "checked": true,
       "minutes": 4.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 汎用タスク2026/12/02（残り時間：4分）"
+      "raw": "- [x] 汎用タスク2026/12/02（残り時間：4分）"
     },
     {
       "name": "国語",
@@ -61,11 +61,11 @@
     {
       "name": "汎用タスク",
       "originDate": "2026-12-03",
-      "checked": false,
+      "checked": true,
       "minutes": 16.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 汎用タスク2026/12/03（残り時間：16分）"
+      "raw": "- [x] 汎用タスク2026/12/03（残り時間：16分）"
     },
     {
       "name": "本読書",
@@ -124,11 +124,11 @@
     {
       "name": "汎用タスク",
       "originDate": "2026-12-05",
-      "checked": false,
+      "checked": true,
       "minutes": 27.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 汎用タスク2026/12/05（残り時間：27分）"
+      "raw": "- [x] 汎用タスク2026/12/05（残り時間：27分）"
     },
     {
       "name": "理科",
@@ -205,11 +205,11 @@
     {
       "name": "汎用タスク",
       "originDate": "2026-12-07",
-      "checked": false,
+      "checked": true,
       "minutes": 8.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 汎用タスク2026/12/07（残り時間：8分）"
+      "raw": "- [x] 汎用タスク2026/12/07（残り時間：8分）"
     },
     {
       "name": "理科",
@@ -250,11 +250,11 @@
     {
       "name": "汎用タスク",
       "originDate": "2026-12-08",
-      "checked": false,
+      "checked": true,
       "minutes": 15.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 汎用タスク2026/12/08（残り時間：15分）"
+      "raw": "- [x] 汎用タスク2026/12/08（残り時間：15分）"
     },
     {
       "name": "数学",
@@ -314,10 +314,10 @@
       "name": "英語",
       "originDate": "2026-12-09",
       "checked": false,
-      "minutes": 42.0,
+      "minutes": 58.0,
       "minutesSource": "parsed",
       "section": "先行",
-      "raw": "- [ ] 英語2026/12/09（42分）"
+      "raw": "- [ ] 英語2026/12/09（58分）"
     },
     {
       "name": "数学",
@@ -327,6 +327,15 @@
       "minutesSource": "parsed",
       "section": "先行",
       "raw": "- [ ] 数学2026/12/09（60分）"
+    },
+    {
+      "name": "汎用タスク",
+      "originDate": "2026-12-09",
+      "checked": false,
+      "minutes": 88.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 汎用タスク2026/12/09（88分）"
     }
   ]
 }
