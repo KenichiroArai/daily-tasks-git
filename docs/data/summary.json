@@ -18664,9 +18664,9 @@
       "declaredCount": 27,
       "total": {
         "count": 28,
-        "minutes": 540.0,
-        "checkedCount": 0,
-        "checkedMinutes": 0.0
+        "minutes": 524.0,
+        "checkedCount": 3,
+        "checkedMinutes": 38.0
       },
       "byItem": {
         "IT・技術学習": {
@@ -18689,9 +18689,9 @@
         },
         "理科": {
           "count": 4,
-          "minutes": 53.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 42.0,
+          "checkedCount": 3,
+          "checkedMinutes": 38.0
         },
         "社会・一般常識": {
           "count": 4,
@@ -18701,7 +18701,7 @@
         },
         "開発": {
           "count": 6,
-          "minutes": 233.0,
+          "minutes": 228.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
@@ -18715,9 +18715,9 @@
       "byOriginMonth": {
         "2026-12": {
           "count": 28,
-          "minutes": 540.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 524.0,
+          "checkedCount": 3,
+          "checkedMinutes": 38.0
         }
       }
     }

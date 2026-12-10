@@ -1081,37 +1081,37 @@
       "issue": 436,
       "declaredCount": 7,
       "total": {
-        "count": 7,
-        "minutes": 273.0,
-        "checkedCount": 1,
-        "checkedMinutes": 38.0
+        "count": 9,
+        "minutes": 306.0,
+        "checkedCount": 3,
+        "checkedMinutes": 52.0
       },
       "byItem": {
         "数学": {
-          "count": 3,
-          "minutes": 113.0,
+          "count": 4,
+          "minutes": 152.0,
           "checkedCount": 1,
           "checkedMinutes": 38.0
         },
         "汎用タスク": {
           "count": 1,
-          "minutes": 88.0,
+          "minutes": 58.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
         "英語": {
-          "count": 3,
-          "minutes": 72.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "count": 4,
+          "minutes": 96.0,
+          "checkedCount": 2,
+          "checkedMinutes": 14.0
         }
       },
       "byOriginMonth": {
         "2026-12": {
-          "count": 7,
-          "minutes": 273.0,
-          "checkedCount": 1,
-          "checkedMinutes": 38.0
+          "count": 9,
+          "minutes": 306.0,
+          "checkedCount": 3,
+          "checkedMinutes": 52.0
         }
       }
     }
