@@ -1,5 +1,5 @@
 {
-  "latestIssue": 436,
+  "latestIssue": 437,
   "items": [
     "英語",
     "国語",
@@ -18664,9 +18664,9 @@
       "declaredCount": 27,
       "total": {
         "count": 28,
-        "minutes": 524.0,
-        "checkedCount": 3,
-        "checkedMinutes": 38.0
+        "minutes": 506.0,
+        "checkedCount": 5,
+        "checkedMinutes": 62.0
       },
       "byItem": {
         "IT・技術学習": {
@@ -18695,15 +18695,15 @@
         },
         "社会・一般常識": {
           "count": 4,
-          "minutes": 52.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 46.0,
+          "checkedCount": 1,
+          "checkedMinutes": 7.0
         },
         "開発": {
           "count": 6,
-          "minutes": 228.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 216.0,
+          "checkedCount": 1,
+          "checkedMinutes": 17.0
         },
         "音楽": {
           "count": 4,
@@ -18715,9 +18715,72 @@
       "byOriginMonth": {
         "2026-12": {
           "count": 28,
-          "minutes": 524.0,
-          "checkedCount": 3,
-          "checkedMinutes": 38.0
+          "minutes": 506.0,
+          "checkedCount": 5,
+          "checkedMinutes": 62.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "issue": 437,
+      "declaredCount": 26,
+      "total": {
+        "count": 26,
+        "minutes": 489.0,
+        "checkedCount": 0,
+        "checkedMinutes": 0.0
+      },
+      "byItem": {
+        "IT・技術学習": {
+          "count": 4,
+          "minutes": 97.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "国語": {
+          "count": 7,
+          "minutes": 80.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "本読書": {
+          "count": 1,
+          "minutes": 1.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "理科": {
+          "count": 1,
+          "minutes": 4.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "社会・一般常識": {
+          "count": 3,
+          "minutes": 39.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "開発": {
+          "count": 5,
+          "minutes": 199.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "音楽": {
+          "count": 5,
+          "minutes": 69.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-12": {
+          "count": 26,
+          "minutes": 489.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
         }
       }
     }
