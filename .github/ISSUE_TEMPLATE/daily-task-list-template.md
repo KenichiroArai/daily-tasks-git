@@ -10,7 +10,6 @@ assignees: KenichiroArai
 ## ルーティン
 
 - [ ] ビッグエコー　１日１回
-- [ ] 記録の更新
 - [ ] CodeSignal
 - [ ] 本読書（30分）
 - [ ] 国語（15分）
