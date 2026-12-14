@@ -1243,21 +1243,21 @@
       "issue": 440,
       "declaredCount": 9,
       "total": {
-        "count": 9,
-        "minutes": 320.0,
+        "count": 11,
+        "minutes": 342.0,
         "checkedCount": 3,
         "checkedMinutes": 55.0
       },
       "byItem": {
         "数学": {
-          "count": 1,
-          "minutes": 25.0,
+          "count": 2,
+          "minutes": 36.0,
           "checkedCount": 1,
           "checkedMinutes": 25.0
         },
         "本読書": {
-          "count": 1,
-          "minutes": 4.0,
+          "count": 2,
+          "minutes": 15.0,
           "checkedCount": 1,
           "checkedMinutes": 4.0
         },
@@ -1276,8 +1276,8 @@
       },
       "byOriginMonth": {
         "2026-12": {
-          "count": 9,
-          "minutes": 320.0,
+          "count": 11,
+          "minutes": 342.0,
           "checkedCount": 3,
           "checkedMinutes": 55.0
         }

@@ -18916,7 +18916,7 @@
       "declaredCount": 36,
       "total": {
         "count": 36,
-        "minutes": 639.0,
+        "minutes": 633.0,
         "checkedCount": 0,
         "checkedMinutes": 0.0
       },
@@ -18947,7 +18947,7 @@
         },
         "開発": {
           "count": 3,
-          "minutes": 95.0,
+          "minutes": 89.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
@@ -18961,7 +18961,7 @@
       "byOriginMonth": {
         "2026-12": {
           "count": 36,
-          "minutes": 639.0,
+          "minutes": 633.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }
