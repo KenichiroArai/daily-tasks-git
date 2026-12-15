@@ -1,5 +1,5 @@
 {
-  "latestIssue": 440,
+  "latestIssue": 441,
   "items": [
     "英語",
     "国語",
@@ -18917,8 +18917,8 @@
       "total": {
         "count": 36,
         "minutes": 633.0,
-        "checkedCount": 0,
-        "checkedMinutes": 0.0
+        "checkedCount": 2,
+        "checkedMinutes": 8.0
       },
       "byItem": {
         "IT・技術学習": {
@@ -18930,8 +18930,8 @@
         "国語": {
           "count": 10,
           "minutes": 125.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 2,
+          "checkedMinutes": 8.0
         },
         "理科": {
           "count": 4,
@@ -18962,6 +18962,63 @@
         "2026-12": {
           "count": 36,
           "minutes": 633.0,
+          "checkedCount": 2,
+          "checkedMinutes": 8.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "issue": 441,
+      "declaredCount": 38,
+      "total": {
+        "count": 38,
+        "minutes": 671.0,
+        "checkedCount": 0,
+        "checkedMinutes": 0.0
+      },
+      "byItem": {
+        "IT・技術学習": {
+          "count": 8,
+          "minutes": 203.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "国語": {
+          "count": 8,
+          "minutes": 117.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "理科": {
+          "count": 5,
+          "minutes": 64.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "社会・一般常識": {
+          "count": 7,
+          "minutes": 99.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "開発": {
+          "count": 3,
+          "minutes": 89.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "音楽": {
+          "count": 7,
+          "minutes": 99.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-12": {
+          "count": 38,
+          "minutes": 671.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }
