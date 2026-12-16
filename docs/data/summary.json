@@ -19030,9 +19030,9 @@
       "declaredCount": 36,
       "total": {
         "count": 36,
-        "minutes": 643.0,
-        "checkedCount": 0,
-        "checkedMinutes": 0.0
+        "minutes": 637.0,
+        "checkedCount": 4,
+        "checkedMinutes": 49.0
       },
       "byItem": {
         "IT・技術学習": {
@@ -19049,9 +19049,9 @@
         },
         "理科": {
           "count": 6,
-          "minutes": 79.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 73.0,
+          "checkedCount": 4,
+          "checkedMinutes": 49.0
         },
         "社会・一般常識": {
           "count": 6,
@@ -19075,9 +19075,9 @@
       "byOriginMonth": {
         "2026-12": {
           "count": 36,
-          "minutes": 643.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 637.0,
+          "checkedCount": 4,
+          "checkedMinutes": 49.0
         }
       }
     }
