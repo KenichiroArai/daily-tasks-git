@@ -1,5 +1,5 @@
 {
-  "latestIssue": 441,
+  "latestIssue": 442,
   "items": [
     "数学",
     "汎用タスク",
@@ -1288,10 +1288,55 @@
       "issue": 441,
       "declaredCount": 9,
       "total": {
+        "count": 13,
+        "minutes": 307.0,
+        "checkedCount": 3,
+        "checkedMinutes": 43.0
+      },
+      "byItem": {
+        "数学": {
+          "count": 2,
+          "minutes": 22.0,
+          "checkedCount": 1,
+          "checkedMinutes": 11.0
+        },
+        "本読書": {
+          "count": 2,
+          "minutes": 15.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "汎用タスク": {
+          "count": 6,
+          "minutes": 177.0,
+          "checkedCount": 1,
+          "checkedMinutes": 15.0
+        },
+        "英語": {
+          "count": 3,
+          "minutes": 93.0,
+          "checkedCount": 1,
+          "checkedMinutes": 17.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-12": {
+          "count": 13,
+          "minutes": 307.0,
+          "checkedCount": 3,
+          "checkedMinutes": 43.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "issue": 442,
+      "declaredCount": 10,
+      "total": {
         "count": 10,
-        "minutes": 298.0,
-        "checkedCount": 1,
-        "checkedMinutes": 11.0
+        "minutes": 204.0,
+        "checkedCount": 3,
+        "checkedMinutes": 26.0
       },
       "byItem": {
         "数学": {
@@ -1303,18 +1348,18 @@
         "本読書": {
           "count": 2,
           "minutes": 15.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 2,
+          "checkedMinutes": 15.0
         },
         "汎用タスク": {
           "count": 5,
-          "minutes": 180.0,
+          "minutes": 132.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
         "英語": {
           "count": 2,
-          "minutes": 92.0,
+          "minutes": 46.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }
@@ -1322,9 +1367,9 @@
       "byOriginMonth": {
         "2026-12": {
           "count": 10,
-          "minutes": 298.0,
-          "checkedCount": 1,
-          "checkedMinutes": 11.0
+          "minutes": 204.0,
+          "checkedCount": 3,
+          "checkedMinutes": 26.0
         }
       }
     }
