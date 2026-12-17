@@ -19030,22 +19030,22 @@
       "declaredCount": 36,
       "total": {
         "count": 36,
-        "minutes": 637.0,
-        "checkedCount": 4,
-        "checkedMinutes": 49.0
+        "minutes": 591.0,
+        "checkedCount": 12,
+        "checkedMinutes": 141.0
       },
       "byItem": {
         "IT・技術学習": {
           "count": 8,
-          "minutes": 183.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 163.0,
+          "checkedCount": 2,
+          "checkedMinutes": 40.0
         },
         "国語": {
           "count": 6,
           "minutes": 78.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 3,
+          "checkedMinutes": 33.0
         },
         "理科": {
           "count": 6,
@@ -19055,9 +19055,9 @@
         },
         "社会・一般常識": {
           "count": 6,
-          "minutes": 78.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 66.0,
+          "checkedCount": 1,
+          "checkedMinutes": 3.0
         },
         "開発": {
           "count": 4,
@@ -19067,17 +19067,17 @@
         },
         "音楽": {
           "count": 6,
-          "minutes": 76.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 62.0,
+          "checkedCount": 2,
+          "checkedMinutes": 16.0
         }
       },
       "byOriginMonth": {
         "2026-12": {
           "count": 36,
-          "minutes": 637.0,
-          "checkedCount": 4,
-          "checkedMinutes": 49.0
+          "minutes": 591.0,
+          "checkedCount": 12,
+          "checkedMinutes": 141.0
         }
       }
     }

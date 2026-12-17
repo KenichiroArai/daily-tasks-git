@@ -1333,8 +1333,8 @@
       "issue": 442,
       "declaredCount": 10,
       "total": {
-        "count": 13,
-        "minutes": 247.0,
+        "count": 14,
+        "minutes": 287.0,
         "checkedCount": 3,
         "checkedMinutes": 26.0
       },
@@ -1352,22 +1352,22 @@
           "checkedMinutes": 15.0
         },
         "汎用タスク": {
-          "count": 5,
-          "minutes": 132.0,
+          "count": 6,
+          "minutes": 157.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
         "英語": {
           "count": 3,
-          "minutes": 49.0,
+          "minutes": 64.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }
       },
       "byOriginMonth": {
         "2026-12": {
-          "count": 13,
-          "minutes": 247.0,
+          "count": 14,
+          "minutes": 287.0,
           "checkedCount": 3,
           "checkedMinutes": 26.0
         }
