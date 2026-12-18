@@ -2,34 +2,34 @@
   "number": 443,
   "title": "2026年12月17日のタスク",
   "date": "2026-12-17",
-  "state": "open",
-  "updatedAt": "2026-12-17T13:36:30Z",
+  "state": "closed",
+  "updatedAt": "2026-12-18T01:33:42Z",
   "sections": [
     "持ち越し",
     "先行"
   ],
   "declaredCount": 25,
   "advanceDeclaredCount": 11,
-  "count": 38,
-  "minutes": 813.0,
+  "count": 40,
+  "minutes": 812.0,
   "items": [
     {
       "name": "開発",
       "originDate": "2026-12-07",
-      "checked": false,
+      "checked": true,
       "minutes": 15.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 開発2026/12/07（残り時間：15分）"
+      "raw": "- [x] 開発2026/12/07（残り時間：15分）"
     },
     {
       "name": "開発",
       "originDate": "2026-12-08",
-      "checked": false,
+      "checked": true,
       "minutes": 35.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 開発2026/12/08（残り時間：35分）"
+      "raw": "- [x] 開発2026/12/08（残り時間：35分）"
     },
     {
       "name": "社会・一般常識",
@@ -53,19 +53,19 @@
       "name": "開発",
       "originDate": "2026-12-09",
       "checked": false,
-      "minutes": 39.0,
+      "minutes": 26.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 開発2026/12/09（残り時間：39分）"
+      "raw": "- [ ] 開発2026/12/09（残り時間：26分）"
     },
     {
       "name": "IT・技術学習",
       "originDate": "2026-12-09",
-      "checked": false,
+      "checked": true,
       "minutes": 2.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] IT・技術学習2026/12/09（残り時間：2分）"
+      "raw": "- [x] IT・技術学習2026/12/09（残り時間：2分）"
     },
     {
       "name": "音楽",
@@ -79,11 +79,11 @@
     {
       "name": "IT・技術学習",
       "originDate": "2026-12-10",
-      "checked": false,
+      "checked": true,
       "minutes": 30.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] IT・技術学習2026/12/10（残り時間：30分）"
+      "raw": "- [x] IT・技術学習2026/12/10（残り時間：30分）"
     },
     {
       "name": "国語",
@@ -106,11 +106,11 @@
     {
       "name": "IT・技術学習",
       "originDate": "2026-12-11",
-      "checked": false,
+      "checked": true,
       "minutes": 30.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] IT・技術学習2026/12/11（残り時間：30分）"
+      "raw": "- [x] IT・技術学習2026/12/11（残り時間：30分）"
     },
     {
       "name": "国語",
@@ -133,11 +133,11 @@
     {
       "name": "IT・技術学習",
       "originDate": "2026-12-12",
-      "checked": false,
+      "checked": true,
       "minutes": 30.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] IT・技術学習2026/12/12（残り時間：30分）"
+      "raw": "- [x] IT・技術学習2026/12/12（残り時間：30分）"
     },
     {
       "name": "国語",
@@ -169,11 +169,11 @@
     {
       "name": "IT・技術学習",
       "originDate": "2026-12-13",
-      "checked": false,
+      "checked": true,
       "minutes": 30.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] IT・技術学習2026/12/13（残り時間：30分）"
+      "raw": "- [x] IT・技術学習2026/12/13（残り時間：30分）"
     },
     {
       "name": "理科",
@@ -205,11 +205,11 @@
     {
       "name": "IT・技術学習",
       "originDate": "2026-12-14",
-      "checked": false,
+      "checked": true,
       "minutes": 1.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] IT・技術学習2026/12/14（残り時間：1分）"
+      "raw": "- [x] IT・技術学習2026/12/14（残り時間：1分）"
     },
     {
       "name": "理科",
@@ -354,6 +354,24 @@
       "minutesSource": "parsed",
       "section": "先行",
       "raw": "- [ ] 英語2026/12/17（30分）"
+    },
+    {
+      "name": "IT・技術学習",
+      "originDate": "2026-12-17",
+      "checked": false,
+      "minutes": 8.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] IT・技術学習2026/12/17（残り時間：8分）"
+    },
+    {
+      "name": "汎用タスク",
+      "originDate": "2026-12-17",
+      "checked": false,
+      "minutes": 4.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 汎用タスク2026/12/17（4分）"
     }
   ]
 }
