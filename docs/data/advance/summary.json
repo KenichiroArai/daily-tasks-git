@@ -1378,8 +1378,8 @@
       "issue": 443,
       "declaredCount": 11,
       "total": {
-        "count": 12,
-        "minutes": 277.0,
+        "count": 13,
+        "minutes": 307.0,
         "checkedCount": 3,
         "checkedMinutes": 68.0
       },
@@ -1403,16 +1403,16 @@
           "checkedMinutes": 28.0
         },
         "英語": {
-          "count": 3,
-          "minutes": 34.0,
+          "count": 4,
+          "minutes": 64.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }
       },
       "byOriginMonth": {
         "2026-12": {
-          "count": 12,
-          "minutes": 277.0,
+          "count": 13,
+          "minutes": 307.0,
           "checkedCount": 3,
           "checkedMinutes": 68.0
         }
