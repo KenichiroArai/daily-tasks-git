@@ -1474,15 +1474,15 @@
       "issue": 445,
       "declaredCount": 10,
       "total": {
-        "count": 10,
-        "minutes": 146.0,
+        "count": 12,
+        "minutes": 240.0,
         "checkedCount": 2,
         "checkedMinutes": 25.0
       },
       "byItem": {
         "数学": {
-          "count": 1,
-          "minutes": 21.0,
+          "count": 2,
+          "minutes": 63.0,
           "checkedCount": 1,
           "checkedMinutes": 21.0
         },
@@ -1493,16 +1493,16 @@
           "checkedMinutes": 0.0
         },
         "英語": {
-          "count": 3,
-          "minutes": 38.0,
+          "count": 4,
+          "minutes": 90.0,
           "checkedCount": 1,
           "checkedMinutes": 4.0
         }
       },
       "byOriginMonth": {
         "2026-12": {
-          "count": 10,
-          "minutes": 146.0,
+          "count": 12,
+          "minutes": 240.0,
           "checkedCount": 2,
           "checkedMinutes": 25.0
         }
