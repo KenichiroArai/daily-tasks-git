@@ -2,16 +2,16 @@
   "number": 444,
   "title": "2026年12月18日のタスク",
   "date": "2026-12-18",
-  "state": "open",
-  "updatedAt": "2026-12-18T14:20:10Z",
+  "state": "closed",
+  "updatedAt": "2026-12-19T00:23:48Z",
   "sections": [
     "持ち越し",
     "先行"
   ],
   "declaredCount": 19,
   "advanceDeclaredCount": 12,
-  "count": 33,
-  "minutes": 607.0,
+  "count": 34,
+  "minutes": 623.0,
   "items": [
     {
       "name": "社会・一般常識",
@@ -309,6 +309,15 @@
       "minutesSource": "parsed",
       "section": "先行",
       "raw": "- [ ] 数学2026/12/18（21分）"
+    },
+    {
+      "name": "汎用タスク",
+      "originDate": "2026-12-18",
+      "checked": false,
+      "minutes": 16.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 汎用タスク2026/12/18（16分）"
     }
   ]
 }
