@@ -19145,21 +19145,21 @@
       "total": {
         "count": 19,
         "minutes": 350.0,
-        "checkedCount": 0,
-        "checkedMinutes": 0.0
+        "checkedCount": 3,
+        "checkedMinutes": 31.0
       },
       "byItem": {
         "国語": {
           "count": 4,
           "minutes": 60.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 2,
+          "checkedMinutes": 30.0
         },
         "本読書": {
           "count": 1,
           "minutes": 1.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 1,
+          "checkedMinutes": 1.0
         },
         "理科": {
           "count": 3,
@@ -19190,8 +19190,8 @@
         "2026-12": {
           "count": 19,
           "minutes": 350.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 3,
+          "checkedMinutes": 31.0
         }
       }
     }
