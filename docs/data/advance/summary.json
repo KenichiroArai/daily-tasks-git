@@ -1513,15 +1513,15 @@
       "issue": 446,
       "declaredCount": 10,
       "total": {
-        "count": 10,
-        "minutes": 159.0,
+        "count": 13,
+        "minutes": 251.0,
         "checkedCount": 3,
         "checkedMinutes": 34.0
       },
       "byItem": {
         "数学": {
-          "count": 1,
-          "minutes": 12.0,
+          "count": 2,
+          "minutes": 47.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
@@ -1531,17 +1531,23 @@
           "checkedCount": 2,
           "checkedMinutes": 30.0
         },
+        "社会・一般常識": {
+          "count": 1,
+          "minutes": 20.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
         "英語": {
-          "count": 3,
-          "minutes": 60.0,
+          "count": 4,
+          "minutes": 97.0,
           "checkedCount": 1,
           "checkedMinutes": 4.0
         }
       },
       "byOriginMonth": {
         "2026-12": {
-          "count": 10,
-          "minutes": 159.0,
+          "count": 13,
+          "minutes": 251.0,
           "checkedCount": 3,
           "checkedMinutes": 34.0
         }
