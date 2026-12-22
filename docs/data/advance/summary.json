@@ -10,8 +10,8 @@
     "社会・一般常識",
     "理科タスク",
     "社会",
-    "国語",
-    "開発"
+    "開発",
+    "国語"
   ],
   "days": [
     {
@@ -1558,21 +1558,21 @@
       "issue": 447,
       "declaredCount": 10,
       "total": {
-        "count": 10,
-        "minutes": 140.0,
+        "count": 13,
+        "minutes": 240.0,
         "checkedCount": 3,
         "checkedMinutes": 28.0
       },
       "byItem": {
         "数学": {
-          "count": 2,
-          "minutes": 29.0,
+          "count": 3,
+          "minutes": 65.0,
           "checkedCount": 1,
           "checkedMinutes": 12.0
         },
         "汎用タスク": {
-          "count": 4,
-          "minutes": 39.0,
+          "count": 5,
+          "minutes": 49.0,
           "checkedCount": 1,
           "checkedMinutes": 12.0
         },
@@ -1587,12 +1587,18 @@
           "minutes": 67.0,
           "checkedCount": 1,
           "checkedMinutes": 4.0
+        },
+        "開発": {
+          "count": 1,
+          "minutes": 54.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
         }
       },
       "byOriginMonth": {
         "2026-12": {
-          "count": 10,
-          "minutes": 140.0,
+          "count": 13,
+          "minutes": 240.0,
           "checkedCount": 3,
           "checkedMinutes": 28.0
         }
