@@ -1,5 +1,5 @@
 {
-  "latestIssue": 447,
+  "latestIssue": 448,
   "items": [
     "数学",
     "汎用タスク",
@@ -9,8 +9,8 @@
     "理科",
     "社会・一般常識",
     "理科タスク",
-    "社会",
     "開発",
+    "社会",
     "国語"
   ],
   "days": [
@@ -1601,6 +1601,57 @@
           "minutes": 240.0,
           "checkedCount": 3,
           "checkedMinutes": 28.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "issue": 448,
+      "declaredCount": 10,
+      "total": {
+        "count": 10,
+        "minutes": 212.0,
+        "checkedCount": 0,
+        "checkedMinutes": 0.0
+      },
+      "byItem": {
+        "数学": {
+          "count": 2,
+          "minutes": 53.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "汎用タスク": {
+          "count": 4,
+          "minutes": 37.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "社会・一般常識": {
+          "count": 1,
+          "minutes": 5.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "英語": {
+          "count": 2,
+          "minutes": 63.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "開発": {
+          "count": 1,
+          "minutes": 54.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-12": {
+          "count": 10,
+          "minutes": 212.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
         }
       }
     }
