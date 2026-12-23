@@ -2,8 +2,8 @@
   "number": 448,
   "title": "2026年12月22日のタスク",
   "date": "2026-12-22",
-  "state": "open",
-  "updatedAt": "2026-12-22T15:01:52Z",
+  "state": "closed",
+  "updatedAt": "2026-12-23T02:07:09Z",
   "sections": [
     "持ち越し",
     "先行"
@@ -11,7 +11,7 @@
   "declaredCount": 11,
   "advanceDeclaredCount": 10,
   "count": 24,
-  "minutes": 397.0,
+  "minutes": 405.0,
   "items": [
     {
       "name": "国語",
@@ -78,39 +78,39 @@
     },
     {
       "name": "国語",
-      "originDate": "2026-12-21",
+      "originDate": "2026-12-20",
       "checked": false,
       "minutes": 15.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 国語2026/12/21（残り時間：15分）"
+      "raw": "- [ ] 国語2026/12/20（残り時間：15分）"
     },
     {
       "name": "理科",
-      "originDate": "2026-12-21",
+      "originDate": "2026-12-20",
       "checked": false,
       "minutes": 12.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 理科2026/12/21（残り時間：12分）"
+      "raw": "- [ ] 理科2026/12/20（残り時間：12分）"
     },
     {
       "name": "IT・技術学習",
-      "originDate": "2026-12-21",
+      "originDate": "2026-12-20",
       "checked": false,
       "minutes": 10.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] IT・技術学習2026/12/21（残り時間：10分）"
+      "raw": "- [ ] IT・技術学習2026/12/20（残り時間：10分）"
     },
     {
       "name": "理科",
-      "originDate": "2026-12-22",
+      "originDate": "2026-12-21",
       "checked": false,
       "minutes": 15.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 理科2026/12/22（残り時間：15分）"
+      "raw": "- [ ] 理科2026/12/21（残り時間：15分）"
     },
     {
       "name": "汎用タスク",
@@ -215,10 +215,10 @@
       "name": "汎用タスク",
       "originDate": "2026-12-22",
       "checked": false,
-      "minutes": 8.0,
+      "minutes": 16.0,
       "minutesSource": "parsed",
       "section": "先行",
-      "raw": "- [ ] 汎用タスク2026/12/22（8分）"
+      "raw": "- [ ] 汎用タスク2026/12/22（16分）"
     },
     {
       "name": "数学",

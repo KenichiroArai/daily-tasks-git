@@ -1,5 +1,5 @@
 {
-  "latestIssue": 448,
+  "latestIssue": 449,
   "items": [
     "数学",
     "汎用タスク",
@@ -1610,7 +1610,7 @@
       "declaredCount": 10,
       "total": {
         "count": 13,
-        "minutes": 288.0,
+        "minutes": 296.0,
         "checkedCount": 8,
         "checkedMinutes": 152.0
       },
@@ -1623,7 +1623,7 @@
         },
         "汎用タスク": {
           "count": 5,
-          "minutes": 42.0,
+          "minutes": 50.0,
           "checkedCount": 3,
           "checkedMinutes": 27.0
         },
@@ -1649,9 +1649,48 @@
       "byOriginMonth": {
         "2026-12": {
           "count": 13,
-          "minutes": 288.0,
+          "minutes": 296.0,
           "checkedCount": 8,
           "checkedMinutes": 152.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "issue": 449,
+      "declaredCount": 5,
+      "total": {
+        "count": 5,
+        "minutes": 84.0,
+        "checkedCount": 2,
+        "checkedMinutes": 23.0
+      },
+      "byItem": {
+        "数学": {
+          "count": 1,
+          "minutes": 4.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "汎用タスク": {
+          "count": 2,
+          "minutes": 23.0,
+          "checkedCount": 2,
+          "checkedMinutes": 23.0
+        },
+        "英語": {
+          "count": 2,
+          "minutes": 57.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-12": {
+          "count": 5,
+          "minutes": 84.0,
+          "checkedCount": 2,
+          "checkedMinutes": 23.0
         }
       }
     }
