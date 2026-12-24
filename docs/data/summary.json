@@ -1,5 +1,5 @@
 {
-  "latestIssue": 449,
+  "latestIssue": 450,
   "items": [
     "英語",
     "国語",
@@ -19453,6 +19453,57 @@
           "minutes": 113.0,
           "checkedCount": 7,
           "checkedMinutes": 73.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "issue": 450,
+      "declaredCount": 7,
+      "total": {
+        "count": 7,
+        "minutes": 137.0,
+        "checkedCount": 0,
+        "checkedMinutes": 0.0
+      },
+      "byItem": {
+        "IT・技術学習": {
+          "count": 2,
+          "minutes": 40.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "国語": {
+          "count": 1,
+          "minutes": 9.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "汎用タスク": {
+          "count": 1,
+          "minutes": 7.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "開発": {
+          "count": 1,
+          "minutes": 60.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "音楽": {
+          "count": 2,
+          "minutes": 21.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-12": {
+          "count": 7,
+          "minutes": 137.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
         }
       }
     }
