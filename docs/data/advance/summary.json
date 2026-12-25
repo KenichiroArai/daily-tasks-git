@@ -1,12 +1,12 @@
 {
-  "latestIssue": 450,
+  "latestIssue": 451,
   "items": [
     "数学",
     "汎用タスク",
     "英語",
     "本読書",
-    "IT・技術学習",
     "理科",
+    "IT・技術学習",
     "社会・一般常識",
     "理科タスク",
     "開発",
@@ -1760,6 +1760,51 @@
           "minutes": 180.0,
           "checkedCount": 4,
           "checkedMinutes": 29.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "issue": 451,
+      "declaredCount": 7,
+      "total": {
+        "count": 7,
+        "minutes": 148.0,
+        "checkedCount": 5,
+        "checkedMinutes": 80.0
+      },
+      "byItem": {
+        "数学": {
+          "count": 2,
+          "minutes": 29.0,
+          "checkedCount": 2,
+          "checkedMinutes": 29.0
+        },
+        "本読書": {
+          "count": 1,
+          "minutes": 12.0,
+          "checkedCount": 1,
+          "checkedMinutes": 12.0
+        },
+        "理科": {
+          "count": 1,
+          "minutes": 12.0,
+          "checkedCount": 1,
+          "checkedMinutes": 12.0
+        },
+        "英語": {
+          "count": 3,
+          "minutes": 95.0,
+          "checkedCount": 1,
+          "checkedMinutes": 27.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-12": {
+          "count": 7,
+          "minutes": 148.0,
+          "checkedCount": 5,
+          "checkedMinutes": 80.0
         }
       }
     }

@@ -1,0 +1,170 @@
+{
+  "number": 451,
+  "title": "2026年12月25日のタスク",
+  "date": "2026-12-25",
+  "state": "open",
+  "updatedAt": "2026-12-25T02:38:09Z",
+  "sections": [
+    "持ち越し",
+    "先行"
+  ],
+  "declaredCount": 10,
+  "advanceDeclaredCount": 7,
+  "count": 17,
+  "minutes": 301.0,
+  "items": [
+    {
+      "name": "音楽",
+      "originDate": "2026-12-19",
+      "checked": false,
+      "minutes": 6.0,
+      "minutesSource": "parsed",
+      "section": "持ち越し",
+      "raw": "- [ ] 音楽2026/12/19（残り時間：6分）"
+    },
+    {
+      "name": "国語",
+      "originDate": "2026-12-22",
+      "checked": false,
+      "minutes": 9.0,
+      "minutesSource": "parsed",
+      "section": "持ち越し",
+      "raw": "- [ ] 国語2026/12/22（残り時間：9分）"
+    },
+    {
+      "name": "音楽",
+      "originDate": "2026-12-22",
+      "checked": false,
+      "minutes": 15.0,
+      "minutesSource": "parsed",
+      "section": "持ち越し",
+      "raw": "- [ ] 音楽2026/12/22（残り時間：15分）"
+    },
+    {
+      "name": "開発",
+      "originDate": "2026-12-23",
+      "checked": false,
+      "minutes": 59.0,
+      "minutesSource": "parsed",
+      "section": "持ち越し",
+      "raw": "- [ ] 開発2026/12/23（残り時間：59分）"
+    },
+    {
+      "name": "IT・技術学習",
+      "originDate": "2026-12-23",
+      "checked": false,
+      "minutes": 5.0,
+      "minutesSource": "parsed",
+      "section": "持ち越し",
+      "raw": "- [ ] IT・技術学習2026/12/23（残り時間：5分）"
+    },
+    {
+      "name": "汎用タスク",
+      "originDate": "2026-12-23",
+      "checked": false,
+      "minutes": 7.0,
+      "minutesSource": "parsed",
+      "section": "持ち越し",
+      "raw": "- [ ] 汎用タスク2026/12/23（残り時間：7分）"
+    },
+    {
+      "name": "国語",
+      "originDate": "2026-12-24",
+      "checked": false,
+      "minutes": 15.0,
+      "minutesSource": "parsed",
+      "section": "持ち越し",
+      "raw": "- [ ] 国語2026/12/24（残り時間：15分）"
+    },
+    {
+      "name": "社会・一般常識",
+      "originDate": "2026-12-24",
+      "checked": false,
+      "minutes": 1.0,
+      "minutesSource": "parsed",
+      "section": "持ち越し",
+      "raw": "- [ ] 社会・一般常識2026/12/24（残り時間：1分）"
+    },
+    {
+      "name": "音楽",
+      "originDate": "2026-12-24",
+      "checked": false,
+      "minutes": 15.0,
+      "minutesSource": "parsed",
+      "section": "持ち越し",
+      "raw": "- [ ] 音楽2026/12/24（残り時間：15分）"
+    },
+    {
+      "name": "汎用タスク",
+      "originDate": "2026-12-24",
+      "checked": false,
+      "minutes": 21.0,
+      "minutesSource": "parsed",
+      "section": "持ち越し",
+      "raw": "- [ ] 汎用タスク2026/12/24（残り時間：21分）"
+    },
+    {
+      "name": "英語",
+      "originDate": "2026-12-22",
+      "checked": true,
+      "minutes": 27.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 英語2026/12/22（27分）"
+    },
+    {
+      "name": "数学",
+      "originDate": "2026-12-23",
+      "checked": true,
+      "minutes": 4.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 数学2026/12/23（4分）"
+    },
+    {
+      "name": "英語",
+      "originDate": "2026-12-23",
+      "checked": false,
+      "minutes": 12.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 英語2026/12/23（12分）"
+    },
+    {
+      "name": "理科",
+      "originDate": "2026-12-23",
+      "checked": true,
+      "minutes": 12.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 理科2026/12/23（12分）"
+    },
+    {
+      "name": "本読書",
+      "originDate": "2026-12-24",
+      "checked": true,
+      "minutes": 12.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 本読書2026/12/24（12分）"
+    },
+    {
+      "name": "数学",
+      "originDate": "2026-12-24",
+      "checked": true,
+      "minutes": 25.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 数学2026/12/24（25分）"
+    },
+    {
+      "name": "英語",
+      "originDate": "2026-12-24",
+      "checked": false,
+      "minutes": 56.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 英語2026/12/24（56分）"
+    }
+  ]
+}
