@@ -1,5 +1,5 @@
 {
-  "latestIssue": 451,
+  "latestIssue": 452,
   "items": [
     "英語",
     "国語",
@@ -19514,27 +19514,27 @@
       "total": {
         "count": 10,
         "minutes": 153.0,
-        "checkedCount": 0,
-        "checkedMinutes": 0.0
+        "checkedCount": 5,
+        "checkedMinutes": 109.0
       },
       "byItem": {
         "IT・技術学習": {
           "count": 1,
           "minutes": 5.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 1,
+          "checkedMinutes": 5.0
         },
         "国語": {
           "count": 2,
           "minutes": 24.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 2,
+          "checkedMinutes": 24.0
         },
         "汎用タスク": {
           "count": 2,
           "minutes": 28.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 1,
+          "checkedMinutes": 21.0
         },
         "社会・一般常識": {
           "count": 1,
@@ -19545,8 +19545,8 @@
         "開発": {
           "count": 1,
           "minutes": 59.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 1,
+          "checkedMinutes": 59.0
         },
         "音楽": {
           "count": 3,
@@ -19559,6 +19559,51 @@
         "2026-12": {
           "count": 10,
           "minutes": 153.0,
+          "checkedCount": 5,
+          "checkedMinutes": 109.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "issue": 452,
+      "declaredCount": 7,
+      "total": {
+        "count": 7,
+        "minutes": 58.0,
+        "checkedCount": 0,
+        "checkedMinutes": 0.0
+      },
+      "byItem": {
+        "汎用タスク": {
+          "count": 1,
+          "minutes": 3.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "理科": {
+          "count": 1,
+          "minutes": 3.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "社会・一般常識": {
+          "count": 2,
+          "minutes": 16.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "音楽": {
+          "count": 3,
+          "minutes": 36.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-12": {
+          "count": 7,
+          "minutes": 58.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }

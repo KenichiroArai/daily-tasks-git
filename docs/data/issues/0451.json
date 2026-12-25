@@ -2,16 +2,16 @@
   "number": 451,
   "title": "2026年12月25日のタスク",
   "date": "2026-12-25",
-  "state": "open",
-  "updatedAt": "2026-12-25T02:38:09Z",
+  "state": "closed",
+  "updatedAt": "2026-12-25T15:14:41Z",
   "sections": [
     "持ち越し",
     "先行"
   ],
   "declaredCount": 10,
   "advanceDeclaredCount": 7,
-  "count": 17,
-  "minutes": 301.0,
+  "count": 24,
+  "minutes": 438.0,
   "items": [
     {
       "name": "音楽",
@@ -25,11 +25,11 @@
     {
       "name": "国語",
       "originDate": "2026-12-22",
-      "checked": false,
+      "checked": true,
       "minutes": 9.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 国語2026/12/22（残り時間：9分）"
+      "raw": "- [x] 国語2026/12/22（残り時間：9分）"
     },
     {
       "name": "音楽",
@@ -43,20 +43,20 @@
     {
       "name": "開発",
       "originDate": "2026-12-23",
-      "checked": false,
+      "checked": true,
       "minutes": 59.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 開発2026/12/23（残り時間：59分）"
+      "raw": "- [x] 開発2026/12/23（残り時間：59分）"
     },
     {
       "name": "IT・技術学習",
       "originDate": "2026-12-23",
-      "checked": false,
+      "checked": true,
       "minutes": 5.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] IT・技術学習2026/12/23（残り時間：5分）"
+      "raw": "- [x] IT・技術学習2026/12/23（残り時間：5分）"
     },
     {
       "name": "汎用タスク",
@@ -70,11 +70,11 @@
     {
       "name": "国語",
       "originDate": "2026-12-24",
-      "checked": false,
+      "checked": true,
       "minutes": 15.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 国語2026/12/24（残り時間：15分）"
+      "raw": "- [x] 国語2026/12/24（残り時間：15分）"
     },
     {
       "name": "社会・一般常識",
@@ -97,11 +97,11 @@
     {
       "name": "汎用タスク",
       "originDate": "2026-12-24",
-      "checked": false,
+      "checked": true,
       "minutes": 21.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 汎用タスク2026/12/24（残り時間：21分）"
+      "raw": "- [x] 汎用タスク2026/12/24（残り時間：21分）"
     },
     {
       "name": "英語",
@@ -165,6 +165,69 @@
       "minutesSource": "parsed",
       "section": "先行",
       "raw": "- [ ] 英語2026/12/24（56分）"
+    },
+    {
+      "name": "本読書",
+      "originDate": "2026-12-25",
+      "checked": false,
+      "minutes": 1.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 本読書2026/12/25（1分）"
+    },
+    {
+      "name": "汎用タスク",
+      "originDate": "2026-12-25",
+      "checked": false,
+      "minutes": 4.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 汎用タスク2026/12/25（4分）"
+    },
+    {
+      "name": "数学",
+      "originDate": "2026-12-25",
+      "checked": false,
+      "minutes": 67.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 数学2026/12/25（67分）"
+    },
+    {
+      "name": "英語",
+      "originDate": "2026-12-25",
+      "checked": false,
+      "minutes": 41.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 英語2026/12/25（41分）"
+    },
+    {
+      "name": "国語",
+      "originDate": "2026-12-25",
+      "checked": false,
+      "minutes": 13.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 国語2026/12/25（13分）"
+    },
+    {
+      "name": "開発",
+      "originDate": "2026-12-25",
+      "checked": false,
+      "minutes": 7.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 開発2026/12/25（7分）"
+    },
+    {
+      "name": "IT・技術学習",
+      "originDate": "2026-12-25",
+      "checked": false,
+      "minutes": 4.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] IT・技術学習2026/12/25（4分）"
     }
   ]
 }
