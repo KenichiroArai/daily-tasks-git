@@ -1717,21 +1717,21 @@
       "issue": 450,
       "declaredCount": 8,
       "total": {
-        "count": 8,
-        "minutes": 87.0,
+        "count": 11,
+        "minutes": 180.0,
         "checkedCount": 4,
         "checkedMinutes": 29.0
       },
       "byItem": {
         "数学": {
-          "count": 2,
-          "minutes": 8.0,
+          "count": 3,
+          "minutes": 33.0,
           "checkedCount": 1,
           "checkedMinutes": 4.0
         },
         "本読書": {
-          "count": 1,
-          "minutes": 8.0,
+          "count": 2,
+          "minutes": 20.0,
           "checkedCount": 1,
           "checkedMinutes": 8.0
         },
@@ -1748,16 +1748,16 @@
           "checkedMinutes": 14.0
         },
         "英語": {
-          "count": 3,
-          "minutes": 45.0,
+          "count": 4,
+          "minutes": 101.0,
           "checkedCount": 1,
           "checkedMinutes": 3.0
         }
       },
       "byOriginMonth": {
         "2026-12": {
-          "count": 8,
-          "minutes": 87.0,
+          "count": 11,
+          "minutes": 180.0,
           "checkedCount": 4,
           "checkedMinutes": 29.0
         }

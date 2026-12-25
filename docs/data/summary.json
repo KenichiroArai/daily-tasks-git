@@ -19462,16 +19462,16 @@
       "declaredCount": 7,
       "total": {
         "count": 7,
-        "minutes": 137.0,
-        "checkedCount": 0,
-        "checkedMinutes": 0.0
+        "minutes": 111.0,
+        "checkedCount": 1,
+        "checkedMinutes": 10.0
       },
       "byItem": {
         "IT・技術学習": {
           "count": 2,
-          "minutes": 40.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 15.0,
+          "checkedCount": 1,
+          "checkedMinutes": 10.0
         },
         "国語": {
           "count": 1,
@@ -19487,7 +19487,7 @@
         },
         "開発": {
           "count": 1,
-          "minutes": 60.0,
+          "minutes": 59.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
@@ -19501,9 +19501,9 @@
       "byOriginMonth": {
         "2026-12": {
           "count": 7,
-          "minutes": 137.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 111.0,
+          "checkedCount": 1,
+          "checkedMinutes": 10.0
         }
       }
     }
