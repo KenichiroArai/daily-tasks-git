@@ -2,25 +2,25 @@
   "number": 453,
   "title": "2026年12月27日のタスク",
   "date": "2026-12-27",
-  "state": "open",
-  "updatedAt": "2026-12-27T02:20:34Z",
+  "state": "closed",
+  "updatedAt": "2026-12-27T15:26:48Z",
   "sections": [
     "持ち越し",
     "先行"
   ],
   "declaredCount": 1,
   "advanceDeclaredCount": 9,
-  "count": 10,
-  "minutes": 189.0,
+  "count": 15,
+  "minutes": 327.0,
   "items": [
     {
       "name": "音楽",
       "originDate": "2026-12-24",
-      "checked": false,
+      "checked": true,
       "minutes": 13.0,
       "minutesSource": "parsed",
       "section": "持ち越し",
-      "raw": "- [ ] 音楽2026/12/24（残り時間：13分）"
+      "raw": "- [x] 音楽2026/12/24（残り時間：13分）"
     },
     {
       "name": "英語",
@@ -102,6 +102,51 @@
       "minutesSource": "parsed",
       "section": "先行",
       "raw": "- [x] 汎用タスク2026/12/25（6分）"
+    },
+    {
+      "name": "数学",
+      "originDate": "2026-12-27",
+      "checked": false,
+      "minutes": 7.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 数学2026/12/27（7分）"
+    },
+    {
+      "name": "英語",
+      "originDate": "2026-12-27",
+      "checked": false,
+      "minutes": 73.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 英語2026/12/27（73分）"
+    },
+    {
+      "name": "汎用タスク",
+      "originDate": "2026-12-27",
+      "checked": false,
+      "minutes": 6.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 汎用タスク2026/12/27（6分）"
+    },
+    {
+      "name": "音楽",
+      "originDate": "2026-12-27",
+      "checked": false,
+      "minutes": 2.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 音楽2026/12/27（2分）"
+    },
+    {
+      "name": "数学",
+      "originDate": "2026-12-27",
+      "checked": false,
+      "minutes": 50.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 数学2026/12/27（50分）"
     }
   ]
 }

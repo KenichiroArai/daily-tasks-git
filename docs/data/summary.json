@@ -1,5 +1,5 @@
 {
-  "latestIssue": 453,
+  "latestIssue": 454,
   "items": [
     "英語",
     "国語",
@@ -19616,25 +19616,38 @@
       "total": {
         "count": 1,
         "minutes": 13.0,
-        "checkedCount": 0,
-        "checkedMinutes": 0.0
+        "checkedCount": 1,
+        "checkedMinutes": 13.0
       },
       "byItem": {
         "音楽": {
           "count": 1,
           "minutes": 13.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 1,
+          "checkedMinutes": 13.0
         }
       },
       "byOriginMonth": {
         "2026-12": {
           "count": 1,
           "minutes": 13.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 1,
+          "checkedMinutes": 13.0
         }
       }
+    },
+    {
+      "date": "2026-12-28",
+      "issue": 454,
+      "declaredCount": 0,
+      "total": {
+        "count": 0,
+        "minutes": 0.0,
+        "checkedCount": 0,
+        "checkedMinutes": 0.0
+      },
+      "byItem": { },
+      "byOriginMonth": { }
     }
   ]
 }

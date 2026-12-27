@@ -1,0 +1,125 @@
+{
+  "number": 454,
+  "title": "2026年12月28日のタスク",
+  "date": "2026-12-28",
+  "state": "open",
+  "updatedAt": "2026-12-27T15:30:05Z",
+  "sections": [
+    "持ち越し",
+    "先行"
+  ],
+  "declaredCount": 0,
+  "advanceDeclaredCount": 12,
+  "count": 12,
+  "minutes": 191.0,
+  "items": [
+    {
+      "name": "英語",
+      "originDate": "2026-12-24",
+      "checked": true,
+      "minutes": 8.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 英語2026/12/24（8分）"
+    },
+    {
+      "name": "数学",
+      "originDate": "2026-12-25",
+      "checked": true,
+      "minutes": 7.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 数学2026/12/25（7分）"
+    },
+    {
+      "name": "英語",
+      "originDate": "2026-12-25",
+      "checked": false,
+      "minutes": 19.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 英語2026/12/25（19分）"
+    },
+    {
+      "name": "社会・一般常識",
+      "originDate": "2026-12-26",
+      "checked": false,
+      "minutes": 5.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 社会・一般常識2026/12/26（5分）"
+    },
+    {
+      "name": "理科",
+      "originDate": "2026-12-26",
+      "checked": true,
+      "minutes": 11.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 理科2026/12/26（11分）"
+    },
+    {
+      "name": "国語",
+      "originDate": "2026-12-26",
+      "checked": true,
+      "minutes": 13.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 国語2026/12/26（13分）"
+    },
+    {
+      "name": "開発",
+      "originDate": "2026-12-26",
+      "checked": false,
+      "minutes": 6.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 開発2026/12/26（6分）"
+    },
+    {
+      "name": "数学",
+      "originDate": "2026-12-27",
+      "checked": true,
+      "minutes": 7.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 数学2026/12/27（7分）"
+    },
+    {
+      "name": "英語",
+      "originDate": "2026-12-27",
+      "checked": false,
+      "minutes": 73.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 英語2026/12/27（73分）"
+    },
+    {
+      "name": "汎用タスク",
+      "originDate": "2026-12-27",
+      "checked": true,
+      "minutes": 6.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 汎用タスク2026/12/27（6分）"
+    },
+    {
+      "name": "音楽",
+      "originDate": "2026-12-27",
+      "checked": true,
+      "minutes": 2.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 音楽2026/12/27（2分）"
+    },
+    {
+      "name": "数学",
+      "originDate": "2026-12-27",
+      "checked": false,
+      "minutes": 34.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 数学2026/12/27（34分）"
+    }
+  ]
+}
