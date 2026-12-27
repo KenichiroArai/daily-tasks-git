@@ -19570,42 +19570,42 @@
       "declaredCount": 7,
       "total": {
         "count": 7,
-        "minutes": 58.0,
-        "checkedCount": 0,
-        "checkedMinutes": 0.0
+        "minutes": 56.0,
+        "checkedCount": 6,
+        "checkedMinutes": 43.0
       },
       "byItem": {
         "汎用タスク": {
           "count": 1,
           "minutes": 3.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 1,
+          "checkedMinutes": 3.0
         },
         "理科": {
           "count": 1,
           "minutes": 3.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 1,
+          "checkedMinutes": 3.0
         },
         "社会・一般常識": {
           "count": 2,
           "minutes": 16.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 2,
+          "checkedMinutes": 16.0
         },
         "音楽": {
           "count": 3,
-          "minutes": 36.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 34.0,
+          "checkedCount": 2,
+          "checkedMinutes": 21.0
         }
       },
       "byOriginMonth": {
         "2026-12": {
           "count": 7,
-          "minutes": 58.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "minutes": 56.0,
+          "checkedCount": 6,
+          "checkedMinutes": 43.0
         }
       }
     }
