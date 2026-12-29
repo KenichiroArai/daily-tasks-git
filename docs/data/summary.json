@@ -1,5 +1,5 @@
 {
-  "latestIssue": 454,
+  "latestIssue": 455,
   "items": [
     "英語",
     "国語",
@@ -19647,6 +19647,26 @@
         "checkedMinutes": 0.0
       },
       "byItem": { },
+      "byOriginMonth": { }
+    },
+    {
+      "date": "2026-12-29",
+      "issue": 455,
+      "declaredCount": 1,
+      "total": {
+        "count": 1,
+        "minutes": 14.0,
+        "checkedCount": 0,
+        "checkedMinutes": 0.0
+      },
+      "byItem": {
+        "汎用タスク": {
+          "count": 1,
+          "minutes": 14.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        }
+      },
       "byOriginMonth": { }
     }
   ]
