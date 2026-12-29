@@ -3,7 +3,7 @@
   "title": "2026年12月28日のタスク",
   "date": "2026-12-28",
   "state": "closed",
-  "updatedAt": "2026-12-29T00:33:29Z",
+  "updatedAt": "2026-12-29T05:38:58Z",
   "sections": [
     "持ち越し",
     "先行"
@@ -168,12 +168,12 @@
     },
     {
       "name": "汎用タスク",
-      "originDate": null,
+      "originDate": "2026-12-28",
       "checked": false,
       "minutes": 34.0,
       "minutesSource": "parsed",
       "section": "先行",
-      "raw": "- [ ] 汎用タスク（34分）"
+      "raw": "- [ ] 汎用タスク2026/12/28（34分）"
     }
   ]
 }

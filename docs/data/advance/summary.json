@@ -1,5 +1,5 @@
 {
-  "latestIssue": 455,
+  "latestIssue": 456,
   "items": [
     "数学",
     "汎用タスク",
@@ -10,8 +10,8 @@
     "IT・技術学習",
     "開発",
     "国語",
-    "理科タスク",
     "音楽",
+    "理科タスク",
     "社会"
   ],
   "days": [
@@ -2045,8 +2045,8 @@
       },
       "byOriginMonth": {
         "2026-12": {
-          "count": 17,
-          "minutes": 448.0,
+          "count": 18,
+          "minutes": 482.0,
           "checkedCount": 7,
           "checkedMinutes": 54.0
         }
@@ -2057,12 +2057,18 @@
       "issue": 455,
       "declaredCount": 11,
       "total": {
-        "count": 12,
-        "minutes": 250.0,
+        "count": 17,
+        "minutes": 425.0,
         "checkedCount": 3,
         "checkedMinutes": 30.0
       },
       "byItem": {
+        "IT・技術学習": {
+          "count": 1,
+          "minutes": 28.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
         "国語": {
           "count": 1,
           "minutes": 15.0,
@@ -2070,8 +2076,8 @@
           "checkedMinutes": 0.0
         },
         "数学": {
-          "count": 1,
-          "minutes": 4.0,
+          "count": 2,
+          "minutes": 42.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
@@ -2082,8 +2088,8 @@
           "checkedMinutes": 0.0
         },
         "汎用タスク": {
-          "count": 1,
-          "minutes": 4.0,
+          "count": 2,
+          "minutes": 17.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
@@ -2100,8 +2106,8 @@
           "checkedMinutes": 5.0
         },
         "英語": {
-          "count": 2,
-          "minutes": 81.0,
+          "count": 3,
+          "minutes": 135.0,
           "checkedCount": 1,
           "checkedMinutes": 19.0
         },
@@ -2112,18 +2118,99 @@
           "checkedMinutes": 6.0
         },
         "音楽": {
-          "count": 1,
-          "minutes": 5.0,
+          "count": 2,
+          "minutes": 47.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }
       },
       "byOriginMonth": {
         "2026-12": {
-          "count": 10,
-          "minutes": 244.0,
+          "count": 17,
+          "minutes": 425.0,
           "checkedCount": 3,
           "checkedMinutes": 30.0
+        }
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "issue": 456,
+      "declaredCount": 14,
+      "total": {
+        "count": 14,
+        "minutes": 299.0,
+        "checkedCount": 8,
+        "checkedMinutes": 100.0
+      },
+      "byItem": {
+        "IT・技術学習": {
+          "count": 1,
+          "minutes": 28.0,
+          "checkedCount": 1,
+          "checkedMinutes": 28.0
+        },
+        "国語": {
+          "count": 1,
+          "minutes": 15.0,
+          "checkedCount": 1,
+          "checkedMinutes": 15.0
+        },
+        "数学": {
+          "count": 2,
+          "minutes": 16.0,
+          "checkedCount": 1,
+          "checkedMinutes": 4.0
+        },
+        "本読書": {
+          "count": 1,
+          "minutes": 2.0,
+          "checkedCount": 1,
+          "checkedMinutes": 2.0
+        },
+        "汎用タスク": {
+          "count": 2,
+          "minutes": 17.0,
+          "checkedCount": 2,
+          "checkedMinutes": 17.0
+        },
+        "理科": {
+          "count": 1,
+          "minutes": 61.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "社会・一般常識": {
+          "count": 1,
+          "minutes": 8.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "英語": {
+          "count": 2,
+          "minutes": 86.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "開発": {
+          "count": 1,
+          "minutes": 29.0,
+          "checkedCount": 1,
+          "checkedMinutes": 29.0
+        },
+        "音楽": {
+          "count": 2,
+          "minutes": 37.0,
+          "checkedCount": 1,
+          "checkedMinutes": 5.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-12": {
+          "count": 14,
+          "minutes": 299.0,
+          "checkedCount": 8,
+          "checkedMinutes": 100.0
         }
       }
     }
