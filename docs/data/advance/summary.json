@@ -2057,8 +2057,8 @@
       "issue": 455,
       "declaredCount": 11,
       "total": {
-        "count": 11,
-        "minutes": 248.0,
+        "count": 12,
+        "minutes": 250.0,
         "checkedCount": 3,
         "checkedMinutes": 30.0
       },
@@ -2072,6 +2072,12 @@
         "数学": {
           "count": 1,
           "minutes": 4.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "本読書": {
+          "count": 1,
+          "minutes": 2.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
