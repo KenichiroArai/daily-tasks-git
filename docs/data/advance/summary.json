@@ -1,13 +1,13 @@
 {
-  "latestIssue": 457,
+  "latestIssue": 458,
   "items": [
     "数学",
     "汎用タスク",
     "英語",
     "本読書",
+    "社会・一般常識",
     "IT・技術学習",
     "理科",
-    "社会・一般常識",
     "開発",
     "国語",
     "音楽",
@@ -2219,8 +2219,8 @@
       "issue": 457,
       "declaredCount": 11,
       "total": {
-        "count": 11,
-        "minutes": 265.0,
+        "count": 17,
+        "minutes": 475.0,
         "checkedCount": 5,
         "checkedMinutes": 51.0
       },
@@ -2231,6 +2231,12 @@
           "checkedCount": 0,
           "checkedMinutes": 0.0
         },
+        "国語": {
+          "count": 1,
+          "minutes": 37.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
         "数学": {
           "count": 2,
           "minutes": 67.0,
@@ -2238,14 +2244,14 @@
           "checkedMinutes": 12.0
         },
         "本読書": {
-          "count": 1,
-          "minutes": 2.0,
+          "count": 2,
+          "minutes": 15.0,
           "checkedCount": 1,
           "checkedMinutes": 2.0
         },
         "汎用タスク": {
-          "count": 1,
-          "minutes": 19.0,
+          "count": 2,
+          "minutes": 46.0,
           "checkedCount": 1,
           "checkedMinutes": 19.0
         },
@@ -2256,8 +2262,8 @@
           "checkedMinutes": 0.0
         },
         "社会・一般常識": {
-          "count": 1,
-          "minutes": 8.0,
+          "count": 2,
+          "minutes": 54.0,
           "checkedCount": 1,
           "checkedMinutes": 8.0
         },
@@ -2268,24 +2274,105 @@
           "checkedMinutes": 0.0
         },
         "開発": {
-          "count": 1,
-          "minutes": 10.0,
+          "count": 2,
+          "minutes": 67.0,
           "checkedCount": 1,
           "checkedMinutes": 10.0
         },
         "音楽": {
-          "count": 1,
-          "minutes": 17.0,
+          "count": 2,
+          "minutes": 47.0,
           "checkedCount": 0,
           "checkedMinutes": 0.0
         }
       },
       "byOriginMonth": {
         "2026-12": {
-          "count": 11,
-          "minutes": 265.0,
+          "count": 17,
+          "minutes": 475.0,
           "checkedCount": 5,
           "checkedMinutes": 51.0
+        }
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "issue": 458,
+      "declaredCount": 12,
+      "total": {
+        "count": 12,
+        "minutes": 276.0,
+        "checkedCount": 4,
+        "checkedMinutes": 99.0
+      },
+      "byItem": {
+        "IT・技術学習": {
+          "count": 1,
+          "minutes": 10.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "国語": {
+          "count": 1,
+          "minutes": 22.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "数学": {
+          "count": 1,
+          "minutes": 25.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "本読書": {
+          "count": 1,
+          "minutes": 13.0,
+          "checkedCount": 1,
+          "checkedMinutes": 13.0
+        },
+        "汎用タスク": {
+          "count": 1,
+          "minutes": 27.0,
+          "checkedCount": 1,
+          "checkedMinutes": 27.0
+        },
+        "理科": {
+          "count": 1,
+          "minutes": 31.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "社会・一般常識": {
+          "count": 1,
+          "minutes": 31.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        },
+        "英語": {
+          "count": 2,
+          "minutes": 28.0,
+          "checkedCount": 1,
+          "checkedMinutes": 2.0
+        },
+        "開発": {
+          "count": 1,
+          "minutes": 57.0,
+          "checkedCount": 1,
+          "checkedMinutes": 57.0
+        },
+        "音楽": {
+          "count": 2,
+          "minutes": 32.0,
+          "checkedCount": 0,
+          "checkedMinutes": 0.0
+        }
+      },
+      "byOriginMonth": {
+        "2026-12": {
+          "count": 12,
+          "minutes": 276.0,
+          "checkedCount": 4,
+          "checkedMinutes": 99.0
         }
       }
     }

@@ -1,5 +1,5 @@
 {
-  "latestIssue": 457,
+  "latestIssue": 458,
   "items": [
     "英語",
     "国語",
@@ -19685,6 +19685,19 @@
     {
       "date": "2026-12-31",
       "issue": 457,
+      "declaredCount": 0,
+      "total": {
+        "count": 0,
+        "minutes": 0.0,
+        "checkedCount": 0,
+        "checkedMinutes": 0.0
+      },
+      "byItem": { },
+      "byOriginMonth": { }
+    },
+    {
+      "date": "2027-01-01",
+      "issue": 458,
       "declaredCount": 0,
       "total": {
         "count": 0,
