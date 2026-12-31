@@ -3,7 +3,7 @@
   "title": "2026年12月31日のタスク",
   "date": "2026-12-31",
   "state": "open",
-  "updatedAt": "2026-12-31T01:01:04Z",
+  "updatedAt": "2026-12-31T01:14:10Z",
   "sections": [
     "持ち越し",
     "先行"
@@ -70,11 +70,11 @@
     {
       "name": "本読書",
       "originDate": "2026-12-30",
-      "checked": false,
+      "checked": true,
       "minutes": 2.0,
       "minutesSource": "parsed",
       "section": "先行",
-      "raw": "- [ ] 本読書2026/12/30（2分）"
+      "raw": "- [x] 本読書2026/12/30（2分）"
     },
     {
       "name": "数学",

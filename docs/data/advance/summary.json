@@ -2221,8 +2221,8 @@
       "total": {
         "count": 11,
         "minutes": 265.0,
-        "checkedCount": 4,
-        "checkedMinutes": 49.0
+        "checkedCount": 5,
+        "checkedMinutes": 51.0
       },
       "byItem": {
         "IT・技術学習": {
@@ -2240,8 +2240,8 @@
         "本読書": {
           "count": 1,
           "minutes": 2.0,
-          "checkedCount": 0,
-          "checkedMinutes": 0.0
+          "checkedCount": 1,
+          "checkedMinutes": 2.0
         },
         "汎用タスク": {
           "count": 1,
@@ -2284,8 +2284,8 @@
         "2026-12": {
           "count": 11,
           "minutes": 265.0,
-          "checkedCount": 4,
-          "checkedMinutes": 49.0
+          "checkedCount": 5,
+          "checkedMinutes": 51.0
         }
       }
     }
