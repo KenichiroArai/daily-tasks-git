@@ -2,16 +2,16 @@
   "number": 458,
   "title": "2027年01月01日のタスク",
   "date": "2027-01-01",
-  "state": "open",
-  "updatedAt": "2026-12-31T15:36:12Z",
+  "state": "closed",
+  "updatedAt": "2027-01-02T00:10:32Z",
   "sections": [
     "持ち越し",
     "先行"
   ],
   "declaredCount": 0,
   "advanceDeclaredCount": 12,
-  "count": 12,
-  "minutes": 276.0,
+  "count": 19,
+  "minutes": 686.0,
   "items": [
     {
       "name": "英語",
@@ -120,6 +120,69 @@
       "minutesSource": "parsed",
       "section": "先行",
       "raw": "- [ ] 音楽2026/12/31（15分）"
+    },
+    {
+      "name": "数学",
+      "originDate": "2027-01-01",
+      "checked": false,
+      "minutes": 73.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 数学2027/01/01（73分）"
+    },
+    {
+      "name": "本読書",
+      "originDate": "2027-01-01",
+      "checked": false,
+      "minutes": 28.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 本読書2027/01/01（28分）"
+    },
+    {
+      "name": "IT・技術学習",
+      "originDate": "2027-01-01",
+      "checked": false,
+      "minutes": 49.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] IT・技術学習2027/01/01（49分）"
+    },
+    {
+      "name": "音楽",
+      "originDate": "2027-01-01",
+      "checked": false,
+      "minutes": 15.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 音楽2027/01/01（15分）"
+    },
+    {
+      "name": "開発",
+      "originDate": "2027-01-01",
+      "checked": false,
+      "minutes": 182.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 開発2027/01/01（182分）"
+    },
+    {
+      "name": "英語",
+      "originDate": "2027-01-01",
+      "checked": false,
+      "minutes": 52.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 英語2027/01/01（52分）"
+    },
+    {
+      "name": "汎用タスク",
+      "originDate": "2027-01-01",
+      "checked": false,
+      "minutes": 11.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 汎用タスク2027/01/01（11分）"
     }
   ]
 }

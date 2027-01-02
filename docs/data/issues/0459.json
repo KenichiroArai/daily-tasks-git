@@ -1,0 +1,152 @@
+{
+  "number": 459,
+  "title": "2027年01月02日のタスク",
+  "date": "2027-01-02",
+  "state": "open",
+  "updatedAt": "2027-01-02T00:48:54Z",
+  "sections": [
+    "持ち越し",
+    "先行"
+  ],
+  "declaredCount": 0,
+  "advanceDeclaredCount": 15,
+  "count": 15,
+  "minutes": 453.0,
+  "items": [
+    {
+      "name": "理科",
+      "originDate": "2026-12-28",
+      "checked": false,
+      "minutes": 16.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 理科2026/12/28（16分）"
+    },
+    {
+      "name": "英語",
+      "originDate": "2026-12-29",
+      "checked": true,
+      "minutes": 26.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 英語2026/12/29（26分）"
+    },
+    {
+      "name": "音楽",
+      "originDate": "2026-12-29",
+      "checked": false,
+      "minutes": 17.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 音楽2026/12/29（17分）"
+    },
+    {
+      "name": "数学",
+      "originDate": "2026-12-30",
+      "checked": true,
+      "minutes": 25.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 数学2026/12/30（25分）"
+    },
+    {
+      "name": "IT・技術学習",
+      "originDate": "2026-12-30",
+      "checked": true,
+      "minutes": 10.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] IT・技術学習2026/12/30（10分）"
+    },
+    {
+      "name": "国語",
+      "originDate": "2026-12-31",
+      "checked": false,
+      "minutes": 7.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 国語2026/12/31（7分）"
+    },
+    {
+      "name": "社会・一般常識",
+      "originDate": "2026-12-31",
+      "checked": false,
+      "minutes": 16.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 社会・一般常識2026/12/31（16分）"
+    },
+    {
+      "name": "音楽",
+      "originDate": "2026-12-31",
+      "checked": true,
+      "minutes": 15.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 音楽2026/12/31（15分）"
+    },
+    {
+      "name": "数学",
+      "originDate": "2027-01-01",
+      "checked": false,
+      "minutes": 68.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 数学2027/01/01（68分）"
+    },
+    {
+      "name": "本読書",
+      "originDate": "2027-01-01",
+      "checked": true,
+      "minutes": 28.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 本読書2027/01/01（28分）"
+    },
+    {
+      "name": "IT・技術学習",
+      "originDate": "2027-01-01",
+      "checked": false,
+      "minutes": 29.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] IT・技術学習2027/01/01（29分）"
+    },
+    {
+      "name": "音楽",
+      "originDate": "2027-01-01",
+      "checked": false,
+      "minutes": 15.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 音楽2027/01/01（15分）"
+    },
+    {
+      "name": "開発",
+      "originDate": "2027-01-01",
+      "checked": false,
+      "minutes": 122.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 開発2027/01/01（122分）"
+    },
+    {
+      "name": "英語",
+      "originDate": "2027-01-01",
+      "checked": false,
+      "minutes": 48.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [ ] 英語2027/01/01（48分）"
+    },
+    {
+      "name": "汎用タスク",
+      "originDate": "2027-01-01",
+      "checked": true,
+      "minutes": 11.0,
+      "minutesSource": "parsed",
+      "section": "先行",
+      "raw": "- [x] 汎用タスク2027/01/01（11分）"
+    }
+  ]
+}
